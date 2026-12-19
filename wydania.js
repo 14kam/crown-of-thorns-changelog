@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[24, "2026-12-18", "Za południowymi przełęczami", ["Świat", "Walka", "Grafika"], ["Lombardia jest o połowę większa. Trzy przełęcze prowadzą do sześciu nowych miejsc, w tym dwóch osad goblinów. Dotychczasowe lokacje zachowały swoje współrzędne.", "Dzik cierniowy szarżuje, Pokutnik popiołu walczy buzdyganem, a Upadły zbrojny bierze szeroki zamach toporem. Zmieniliśmy modele i animacje wcześniejszych wrogów.", "Przeciwnicy patrolują okolicę, sprawdzają pole widzenia i przeszkody. Wilki trzymają się lasów, gobliny próbują zajść cię z boku. Wokół Mediolanu powstała bezpieczna strefa.", "Wieczorem mieszkańcy wracają do domów. O świcie stopniowo wychodzą na ulice.", "Trzy podziemia mają nowe skalne wejścia, 16 dodatkowych komnat i 26 nowych połączeń. Starsze zapisy zachowują zdobyte łupy i pokonanych wrogów."]],
 [23,"2026-12-18","Korona cierniowa i kronika zmian",["Interfejs"],[
 "Worldforge zmienia nazwę na Crown of Thorns. Nowe logo przedstawia koronę cierniową. Kronika jest dostępna w sześciu językach." ,
 "Z menu głównego i menu pauzy otworzysz historię wszystkich wydań Crown of Thorns. Podczas rozgrywki kronika otwiera się w osobnej karcie.",
