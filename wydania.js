@@ -1,0 +1,113 @@
+// Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
+window.worldforgeReleases = [
+[23,"2026-12-18","Korona cierniowa i kronika zmian",["Interfejs"],[
+"Worldforge zmienia nazwę na Crown of Thorns. Nowe logo przedstawia koronę cierniową. Kronika jest dostępna w sześciu językach." ,
+"Z menu głównego i menu pauzy otworzysz historię wszystkich wydań Crown of Thorns. Podczas rozgrywki kronika otwiera się w osobnej karcie.",
+"Wyszukasz zmiany po słowach i numerze wersji. Filtry pozwalają prześledzić rozwój wybranego elementu gry."
+]],
+[22,"2026-12-18","Nocne cienie i płynniejszy Mediolan",["Grafika","Wydajność","Interfejs"],[
+"Przy istniejącym autozapisie rozpoczęcie nowej gry potwierdzasz bezpośrednio w menu. Przeglądarka nie musi już otwierać dodatkowego okna.",
+"Nocą cienie bohatera, mieszkańców, potworów, drzew i budynków reagują na pobliskie latarnie i okna. W jaskiniach światło pochodzi także z lokalnych źródeł.",
+"Trawa pozostaje widoczna na całym ekranie również przy oddaleniu kamery do 140% i niżej. Zmieniliśmy próbkowanie tekstur, by ograniczyć jasne smugi.",
+"Uprościliśmy modele używane do rysowania cieni mieszkańców i ograniczyliśmy rysowanie bruku poza ekranem."
+]],
+[21,"2026-12-18","Osiem rodzajów broni",["Walka","Grafika","Świat","Interfejs"],[
+"W plecaku testowym znajdziesz topór bojowy, młot, buzdygan i falchion. Do walki oburącz służą długi miecz, topór drzewcowy, włócznia i glewia.",
+"Każda broń ma własny model 3D, zasięg, obrażenia, tempo i koszt wytrzymałości. Włócznią wyprowadzasz pchnięcia. Po wybraniu broni dwuręcznej tarcza wraca do plecaka.",
+"Dodaliśmy ikony broni, tarcz i pięciu umiejętności. Ustabilizowaliśmy barki podczas marszu i biegu.",
+"Przy mieście pozostał jeden most ze słabszym światłem latarni. Kałuże są szersze, a trawa łagodniej odchyla się pod stopami."
+]],
+[20,"2026-12-18","Skarby, zioła i Nocny Łowca",["Świat","Grafika","Walka"],[
+"Bohater podchodzi do skrzyni, pochyla się i podnosi wieko. Dopiero wtedy otrzymujesz łup.",
+"Krwawnik, szałwia, dziurawiec, cykoria i mak polny mają osobne grafiki. Beczki zyskały modele 3D.",
+"Do zdobycia są miecz jednoręczny, sztylet tarczowy oraz elementy pancerza. Starsze zapisy otrzymały dodatkowe miejsca na wyposażenie.",
+"Nocny Łowca pojawia się poza polem widzenia jako osobny przeciwnik. Zwykły wilk zachowuje swoją postać po zmroku."
+]],
+[19,"2026-12-18","Ślady na mokrej ziemi",["Świat","Grafika","Walka"],[
+"Bohater, mieszkańcy i potwory zostawiają ślady na miękkim podłożu. Deszcz stopniowo je zaciera.",
+"Kałuże rosną i łączą się w miarę opadów, a ich wygląd zależy od nawierzchni. Liście opadają wolniej i znikają w różnym czasie.",
+"Bruk zyskał różne tekstury. Usunęliśmy światło związane z bohaterem i poprawiliśmy tor ostrza podczas cięcia."
+]],
+[18,"2026-12-18","Deszcz nad brukiem",["Grafika","Świat","Wydajność"],[
+"Ulice Mediolanu pokrywają lekko nierówne kamienie 3D. Mokry bruk odbija więcej światła. Gra pomija sektory ulic poza widokiem kamery.",
+"Deszcz pada w konkretnych miejscach świata. Krople trafiają w różne części kałuż.",
+"Siła wiatru i długość pogody zmieniają się nieregularnie. Korony drzew kołyszą się mocniej niż pnie, a silne podmuchy strącają liście."
+]],
+[17,"2026-12-18","Zapisy gry i nowe rubieże",["Świat","Interfejs","Wydajność"],[
+"W menu możesz zapisać grę ręcznie lub wczytać autozapis. Oba zapisy pozostają w używanej przeglądarce.",
+"Na mapie pojawiły się Dwór Sokolnika, Obóz węglarzy i Kaplica nad mokradłami. Wygładziliśmy brzegi rzeki i dodaliśmy trójwymiarowe skrzynie ze skarbami.",
+"Gra zbiera lokalne próbki wydajności wraz z miejscem i pogodą. Z menu pobierzesz raport FPS w formacie JSON.",
+"Poprawiliśmy szczegółowość podłoża i sposób nakładania mgły."
+]],
+[16,"2026-12-18","Trzy oblicza podziemi",["Świat","Walka","Grafika","Wydajność"],[
+"Groty i kopalnia różnią się nawierzchnią, oświetleniem i wyposażeniem komnat. Skały nie rzucają już cieni od światła gracza.",
+"Bieg otrzymał własny ruch nóg i tułowia. Tarcza spoczywa bliżej boku, a miecz ma poprawiony chwyt i tor zamachu.",
+"Zmieniliśmy sposób przygotowywania terenu przy zmianie powiększenia."
+]],
+[15,"2026-12-18","Cięcia mieczem i ptaki na trakcie",["Walka","Grafika","Świat"],[
+"Bohater wykonuje różne zamachy i unosi tarczę do bloku. Trafieniu towarzyszą ślad ostrza i iskry.",
+"Ptaki chodzą po ziemi i zrywają się do lotu, gdy podejdziesz za blisko.",
+"Pierścień pod bohaterem pokazuje stan zdrowia w dziesięciu częściach. Kałuże i oznaczenia wyświetlają się pod postaciami."
+]],
+[14,"2026-12-18","Stal, skóra i ruch postaci",["Grafika","Wydajność"],[
+"Materiały PBR różnicują odbicia światła na metalu, skórze i tkaninach. Mapy normalnych nadają powierzchniom drobny relief.",
+"Animacje szkieletowe poruszają modelami i ich cieniami. Gra ponownie wykorzystuje geometrię postaci podczas ruchu."
+]],
+[13,"2026-12-18","Przejście na Babylon.js",["Grafika","Wydajność"],[
+"Babylon.js przejął rysowanie świata i postaci przez WebGL 2. Zachowaliśmy izometryczny widok i malowane elementy otoczenia.",
+"Gra grupuje elementy korzystające z tej samej tekstury. W razie problemów z WebGL może przejść w tryb zgodności."
+]],
+[12,"2026-12-18","Plecak i gotowość bojowa",["Walka","Interfejs","Świat"],[
+"Klawisz I otwiera plecak. Przeciągaj przedmioty między polami, zbieraj pięć gatunków ziół i podnoś łupy zależne od rodzaju wroga.",
+"Klawisz F pozwala dobyć lub schować broń. W mieście obowiązuje zakaz jej dobywania. Podczas odpoczynku bohater odkłada miecz i tarczę.",
+"Podwójne kliknięcie rozpoczyna bieg. Sprint i ataki zużywają wytrzymałość. Dodaliśmy kule życia i many, pasek wytrzymałości oraz pełny ekran.",
+"Mieszkańcy poruszają się wolniej i reagują na otoczenie. Zmieniliśmy wygląd trawy oraz zmniejszyliśmy znacznik kliknięcia."
+]],
+[11,"2026-12-17","Odpoczynek i pięć umiejętności",["Walka","Interfejs","Grafika"],[
+"Na pasku pojawiły się Uzdrowienie, Mocny cios, Egida, Fala ogłuszenia i Pośpiech. Każda umiejętność ma własny czas odnowienia.",
+"Poza zagrożeniem możesz usiąść i odzyskać zdrowie. Ruch lub niebezpieczeństwo przerywa odpoczynek.",
+"Kliknięcie na ziemi pozostawia krótki efekt. Podczas deszczu tworzą się kałuże."
+]],
+[10,"2026-12-17","Komnaty i korytarze",["Świat","Interfejs","Wydajność"],[
+"Podziemia rozrosły się o połączone sale i odnogi. Poprawiliśmy obrysy kolizji budynków. Klawisz F3 pokazuje ich granice.",
+"Do menu głównego trafiły osobne wejścia do gry i edytora. Przed startem gra przygotowuje świat i modele.",
+"Zmniejszyliśmy maksymalne oddalenie kamery i poszerzyliśmy obszar rysowania roślinności."
+]],
+[9,"2026-12-17","Widoczność i kolizje",["Grafika","Wydajność","Interfejs"],[
+"Budynki otrzymały dokładniejsze fundamenty. Gdy obiekt zasłania bohatera, przezroczysty staje się tylko fragment w jego pobliżu.",
+"Gra przygotowuje teren w częściach i ogranicza pracę poza kadrem. Dodaliśmy licznik FPS.",
+"Wysmukliliśmy sylwetki postaci."
+]],
+[8,"2026-12-17","Postacie w trzech wymiarach",["Grafika","Walka"],[
+"Bohater, mieszkańcy i przeciwnicy otrzymali przestrzenne modele na tle dwuwymiarowego świata.",
+"Ruch kończyn, miecza i tarczy zależy od pozy oraz kierunku postaci. Wilki otrzymały osobny model ruchu."
+]],
+[7,"2026-12-17","Kamienne mosty i kręte drogi",["Świat","Grafika","Walka"],[
+"Dodaliśmy kamienne mosty z latarniami, łagodniejsze zakręty dróg i więcej detali terenu. W centrum rośnie mniej drzew.",
+"Rozbudowaliśmy animacje mieszkańców i potworów, efekty świetlne oraz informacje o trafieniach."
+]],
+[6,"2026-12-17","Życie na ulicach Mediolanu",["Świat","Grafika","Wydajność"],[
+"Rozsunęliśmy budynki i zmieniliśmy układ ulic. Mieszkańcy zaczęli spacerować wyznaczonymi trasami.",
+"Rzeka zyskała animowany nurt. Zmieniliśmy rysowanie deszczu, aby ograniczyć spadki płynności."
+]],
+[5,"2026-12-17","Dzień, noc i wiatr",["Świat","Grafika"],[
+"W Lombardii zmieniają się pora dnia, opady i mgła. Słońce przesuwa cienie obiektów.",
+"Wiatr porusza drzewami, a trawa reaguje na przechodzącego bohatera."
+]],
+[4,"2026-12-17","Gęstszy las i trudniejsza walka",["Grafika","Walka"],[
+"Zróżnicowaliśmy drzewa, zagęściliśmy roślinność i poprawiliśmy proporcje budynków. Ściany jaskiń zyskały bardziej nieregularne skały.",
+"Przeciwnicy stali się groźniejsi. Bohater może osłonić się tarczą."
+]],
+[3,"2026-12-17","Wyprawa poza Mediolan",["Świat","Walka"],[
+"Osada stała się częścią Mediolanu. Na większej mapie Lombardii znajdziesz lasy, opactwo, strażnicę i wilki.",
+"Otwarto Grotę Przemytników, Czarną Szczelinę i Kopalnię Cierni. Mapa regionu pomaga odnaleźć wejścia."
+]],
+[2,"2026-12-17","Pierwsze starcia",["Walka","Świat"],[
+"Bohater porusza się swobodnie i omija przeszkody w drodze do wskazanego celu.",
+"Dodaliśmy przeciwników, walkę, pasek zdrowia, licznik pokonanych wrogów i większą osadę."
+]],
+[1,"2026-12-17","Początki Crown of Thorns",["Świat","Interfejs"],[
+"Pierwsze wydanie połączyło izometryczną eksplorację z edytorem map. Możesz wygenerować teren, malować podłoże i rozstawiać obiekty.",
+"Mapy można zapisywać, eksportować i importować. Do sterowania dotykowego służy wirtualny drążek."
+]]
+]
