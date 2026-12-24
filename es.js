@@ -1,4 +1,9 @@
 window.notes.es={
+  67: ["Rostros de Milán", "Habitantes, mercaderes y guardias tienen rostros nuevos en 3D. Conservan sus trajes y tocados. El sombreado se simplifica a distancia.", "El juego se llama ahora Crown of Thorns: The Last Confession. Eliminamos el fondo negro del logotipo."],
+  66: ["Tres distancias", "A media distancia se mantienen los detalles de la ropa y se simplifica la malla de la cabeza. Al alejar la cámara se aligera el modelo entero."],
+  65: ["Lana y cuero", "Mejoramos los pliegues de las mangas, el borde del cinturón y las cañas de las botas. La luz resalta el tejido y la textura de la piel."],
+  64: ["Cabello y barba", "De cerca se distinguen mechones superpuestos, el pelo recogido y los pelos cortos del borde de la barba. El casco oculta el peinado."],
+  63: ["Rasgos y proporciones", "Ambos personajes tienen párpados, mejillas y labios más definidos. Retocamos el cuello, las manos y los dedos conservando las animaciones."],
   62: ["Retrato de viajero", "El creador muestra al personaje elegido en 3D con luz suave, sombra bajo los pies y una respiración tranquila.", "Arrastra para girar. Acerca el rostro con el botón, la rueda del ratón o dos dedos. Sin soporte 3D se muestra una imagen fija."],
   61: ["Rostros de viajeros", "Los dos personajes jugables tienen modelos distintos con un esqueleto común. Añadimos texturas faciales, pliegues a las capas de lana y bordados en los bajos de las túnicas.", "Los nuevos rostros aparecen en el creador de personajes. Al alejar la cámara se usan modelos más ligeros para ambos."],
   60: ["El viajero y el rendimiento", "A distancia se muestra un modelo más ligero del viajero. Los detalles vuelven al acercar la cámara. Simplificamos la sombra en movimiento y redujimos los cálculos de animación de los habitantes.", "Retocamos la mandíbula, el pelo y los pliegues de la capa del viajero, además de los reflejos en la piel y las telas."],

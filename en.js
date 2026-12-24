@@ -1,4 +1,9 @@
 window.notes.en={
+  67: ["Faces of Milan", "Townsfolk, merchants and guards have new faces in 3D. They keep their outfits and headwear. Shading is simplified at a distance.", "The game is now called Crown of Thorns: The Last Confession. We removed the dark box behind the title."],
+  66: ["Three distances", "At medium zoom the outfit retains detail while the head uses a simpler mesh. Zooming out switches the whole character to a lighter model."],
+  65: ["Wool and leather", "We refined sleeve folds, belt trim and boot shafts. Light now brings out the weave of cloth and the texture of skin."],
+  64: ["Hair and beard", "Zoom in to see layered locks, pinned hair and short strands along the beard. Helmets hide the hairstyle."],
+  63: ["Features and proportions", "Both player models have more defined eyelids, cheeks and lips. We reshaped the neck, hands and fingers while keeping the existing animations."],
   62: ["Portrait of a wanderer", "The character creator shows your chosen character in 3D with soft lighting, a shadow underfoot and gentle breathing.", "Drag to rotate. Zoom in on the face with the button, mouse wheel or two fingers. A still preview is available without 3D support."],
   61: ["Faces of the wanderers", "Both player characters now have distinct models on a shared skeleton. We added facial textures, folds in wool capes and embroidered tunic hems.", "The character creator shows the new faces. Both characters use lighter models when the camera pulls back."],
   60: ["The wanderer and performance", "A lighter wanderer model appears at a distance. Fine details return as you zoom in. We simplified the moving shadow and reduced animation calculations for townsfolk.", "We reshaped the wanderer’s jaw, hair and cloak folds and adjusted how skin and fabric reflect light."],

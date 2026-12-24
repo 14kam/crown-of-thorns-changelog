@@ -44,7 +44,7 @@ function render(){
 }
 function language(l){
  locale=l;strings=labels[l].split('|');document.documentElement.lang=l;$('lang').value=l
- document.title='Crown of Thorns · '+strings[0]
+ document.title='Crown of Thorns: The Last Confession · '+strings[0]
  for(const [id,i] of Object.entries({title:0,sub:1,play:2,none:14,clear:15,up:16}))$(id).textContent=strings[i]
  $('query').placeholder=strings[9];$('query').setAttribute('aria-label',strings[9])
  $('filters').replaceChildren(...strings.slice(3,9).map((label,i)=>{let b=node('button',label);b.onclick=()=>{cat=i;render()};return b}))

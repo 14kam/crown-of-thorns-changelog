@@ -1,4 +1,9 @@
 window.notes.it={
+  67: ["Volti di Milano", "Cittadini, mercanti e guardie hanno nuovi volti in 3D. Conservano abiti e copricapi. L’ombreggiatura si semplifica a distanza.", "Il gioco si chiama ora Crown of Thorns: The Last Confession. Abbiamo rimosso lo sfondo nero del logo."],
+  66: ["Tre distanze", "A media distanza gli abiti restano dettagliati mentre la testa usa una geometria più semplice. Da lontano si alleggerisce l’intero modello."],
+  65: ["Lana e cuoio", "Abbiamo rifinito le pieghe delle maniche, il bordo della cintura e i gambali degli stivali. La luce mette in risalto la trama dei tessuti e la grana della pelle."],
+  64: ["Capelli e barba", "Da vicino si distinguono ciocche sovrapposte, capelli raccolti e peli corti sul bordo della barba. L’elmo nasconde la pettinatura."],
+  63: ["Lineamenti e proporzioni", "Entrambi i personaggi hanno palpebre, guance e labbra più definite. Abbiamo rimodellato collo, mani e dita mantenendo le animazioni."],
   62: ["Ritratto del viandante", "Il creatore mostra il personaggio scelto in 3D con luce soffusa, ombra sotto i piedi e respiro tranquillo.", "Trascina per ruotare. Ingrandisci il volto con il pulsante, la rotellina del mouse o due dita. Senza supporto 3D è disponibile un’anteprima statica."],
   61: ["Volti dei viandanti", "I due personaggi giocabili hanno modelli distinti con uno scheletro comune. Abbiamo aggiunto texture dei volti, pieghe nei mantelli di lana e orli ricamati sulle tuniche.", "I nuovi volti sono visibili durante la creazione del personaggio. A distanza entrambi usano modelli più leggeri."],
   60: ["Il viandante e le prestazioni", "Da lontano appare un modello più leggero del viandante. I dettagli tornano avvicinando la telecamera. Abbiamo semplificato l’ombra in movimento e ridotto i calcoli per le animazioni degli abitanti.", "Abbiamo ritoccato la mascella, i capelli e le pieghe del mantello del viandante, oltre ai riflessi sulla pelle e sui tessuti."],
