@@ -1,4 +1,9 @@
 window.notes.es={
+  81: ["Ropa de viaje", "Retocamos los pliegues de las mangas y la capa, el cuello de lino y las botas. Del cinturón cuelga una pequeña bolsa decorativa."],
+  80: ["Huellas del tiempo", "Elige piel natural, una cicatriz en la mejilla o arrugas. Acerca la cámara para apreciar la textura de la piel. La elección se guarda con el personaje."],
+  79: ["Mechones y barba", "El pelo cae de forma asimétrica. En el retrato, las cejas y la barba corta se adaptan a los rasgos elegidos."],
+  78: ["Corte y proporciones", "La túnica, las mangas y las calzas siguen las medidas corporales de MPFB. Se conservan las animaciones de marcha y combate."],
+  77: ["Modelos más ligeros", "Los archivos de ambos personajes ocupan menos. Los mechones más finos se reservan para el creador."],
   76: ["Del retrato a la calle", "El modelo más detallado se queda en el creador. A distancia se simplifican las cabezas y el pelo de los habitantes."],
   75: ["Apariencia guardada", "Se guardan los rasgos y el color del pelo y de la ropa. Las partidas anteriores usan los valores predeterminados."],
   74: ["Tintes de lana", "La ropa inicial ofrece tres tonos inspirados en la oliva, la rubia y el glasto."],

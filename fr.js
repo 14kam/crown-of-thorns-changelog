@@ -1,4 +1,9 @@
 window.notes.fr={
+  81: ["Tenue de voyage", "Les plis des manches et de la cape, le col en lin et les bottes ont été retravaillés. Une petite bourse décorative pend à la ceinture."],
+  80: ["Marques du temps", "Choisissez une peau naturelle, une cicatrice sur la joue ou des rides. Zoomez pour voir le grain de la peau. Le choix est sauvegardé."],
+  79: ["Mèches et barbe", "Les cheveux tombent de façon asymétrique. Dans le portrait, les sourcils et la barbe courte suivent les traits choisis."],
+  78: ["Coupe et proportions", "La tunique, les manches et les chausses suivent les mensurations issues de MPFB. La marche et le combat gardent leurs animations."],
+  77: ["Modèles allégés", "Les fichiers des deux personnages sont plus légers. Les mèches les plus fines sont réservées au créateur."],
   76: ["Du portrait à la rue", "Le modèle le plus détaillé reste dans le créateur. Au loin, les têtes et cheveux des habitants sont simplifiés."],
   75: ["Apparence sauvegardée", "Les sauvegardes conservent les traits et les couleurs des cheveux et des vêtements. Les anciennes utilisent les valeurs par défaut."],
   74: ["Teintures de laine", "Les vêtements de départ se déclinent en trois teintes inspirées de l’olive, de la garance et du pastel."],

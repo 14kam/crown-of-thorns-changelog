@@ -1,5 +1,10 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[81, "2026-12-24", "Strój wędrowca", ["Grafika"], ["Poprawiliśmy układ fałd na rękawach i płaszczu, lniany kołnierz oraz kształt butów. Przy pasie nosisz teraz małą ozdobną sakiewkę."]],
+[80, "2026-12-24", "Ślady na twarzy", ["Grafika"], ["W kreatorze możesz wybrać naturalną cerę, bliznę na policzku lub zmarszczki. W zbliżeniu widać drobną fakturę skóry. Wybór jest zapisywany z postacią."]],
+[79, "2026-12-24", "Kosmyki i zarost", ["Grafika"], ["Włosy układają się asymetrycznie. W portrecie brwi i krótki zarost dopasowują się do wybranych rysów twarzy."]],
+[78, "2026-12-24", "Krój i proporcje", ["Grafika"], ["Krój tuniki, rękawów i nogawic uwzględnia wymiary ciała z MPFB. Zachowaliśmy dotychczasowe animacje chodu i walki."]],
+[77, "2026-12-24", "Lżejsze modele", ["Wydajność"], ["Zmniejszyliśmy rozmiar plików obu sylwetek. Drobne pasma włosów widać przede wszystkim w kreatorze."]],
 [76, "2026-12-24", "Od portretu do ulicy", ["Wydajność"], ["Najdokładniejszy model pozostaje w kreatorze. Przy oddaleniu mieszkańcy mają uproszczone głowy i włosy."]],
 [75, "2026-12-24", "Wygląd w zapisie", ["Grafika"], ["Gra zapisuje wybrane rysy, barwę włosów i ubrania. Starsze zapisy korzystają z domyślnego wyglądu."]],
 [74, "2026-12-24", "Barwy wełny", ["Grafika"], ["Strój początkowy ma trzy warianty inspirowane oliwką, marzanną i urzetem."]],

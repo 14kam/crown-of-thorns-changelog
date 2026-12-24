@@ -1,4 +1,9 @@
 window.notes.it={
+  81: ["Abiti da viaggio", "Abbiamo rifinito le pieghe delle maniche e del mantello, il colletto di lino e gli stivali. Alla cintura pende una piccola scarsella decorativa."],
+  80: ["Segni del tempo", "Scegli pelle naturale, una cicatrice sulla guancia o rughe. Avvicinati per vedere la grana della pelle. La scelta viene salvata con il personaggio."],
+  79: ["Ciocche e barba", "I capelli cadono in modo asimmetrico. Nel ritratto sopracciglia e barba corta seguono i lineamenti scelti."],
+  78: ["Taglio e proporzioni", "Tunica, maniche e calze seguono le misure del corpo ricavate da MPFB. Le animazioni di camminata e combattimento restano invariate."],
+  77: ["Modelli più leggeri", "I file dei due personaggi sono più piccoli. Le ciocche più fini sono riservate al creatore."],
   76: ["Dal ritratto alla strada", "Il modello più dettagliato resta nel creatore. Da lontano le teste e i capelli dei cittadini sono semplificati."],
   75: ["Aspetto salvato", "I salvataggi conservano lineamenti e colori di abiti e capelli. Quelli precedenti usano i valori predefiniti."],
   74: ["Tinture della lana", "Gli abiti iniziali hanno tre tinte ispirate a oliva, robbia e guado."],

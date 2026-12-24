@@ -1,4 +1,9 @@
 window.notes.en={
+  81: ["Traveller’s attire", "We refined the folds on the sleeves and cloak, the linen collar and the shape of the boots. A small decorative purse hangs from the belt."],
+  80: ["Marks of time", "Choose natural skin, a cheek scar or wrinkles in the creator. Zoom in to see fine skin texture. Your choice is saved with the character."],
+  79: ["Locks and stubble", "Hair falls asymmetrically. Portrait brows and short facial hair follow your chosen features."],
+  78: ["Fit and proportions", "Tunic, sleeves and hose are tailored to MPFB body measurements. Walking and combat animations remain unchanged."],
+  77: ["Lighter models", "Both character models have smaller files. The finest hair strands are reserved for the creator."],
   76: ["From portrait to street", "The most detailed model stays in the creator. Distant townsfolk use simpler heads and hair."],
   75: ["Saved appearance", "Saves retain facial features, hair colour and clothing dye. Older saves use defaults."],
   74: ["Wool dyes", "Starting clothes come in three shades inspired by olive, madder and woad."],

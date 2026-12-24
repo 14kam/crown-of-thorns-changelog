@@ -1,4 +1,9 @@
 window.notes.de={
+  81: ["Reisekleidung", "Ärmel und Mantel fallen natürlicher. Leinenkragen und Stiefel wurden überarbeitet. Am Gürtel hängt ein kleiner Zierbeutel."],
+  80: ["Spuren der Zeit", "Wähle natürliche Haut, eine Wangennarbe oder Falten. In der Nahansicht ist die feine Hautstruktur sichtbar. Die Wahl wird gespeichert."],
+  79: ["Strähnen und Bart", "Das Haar fällt asymmetrisch. Im Porträt passen sich Brauen und Bartstoppeln den gewählten Gesichtszügen an."],
+  78: ["Schnitt und Proportionen", "Tunika, Ärmel und Beinlinge sind an die Körpermaße aus MPFB angepasst. Geh- und Kampfanimationen bleiben erhalten."],
+  77: ["Kleinere Modelldateien", "Beide Figuren benötigen weniger Speicherplatz beim Download. Die feinsten Strähnen sind dem Editor vorbehalten."],
   76: ["Vom Porträt zur Straße", "Das feinste Modell bleibt im Editor. Köpfe und Haare entfernter Stadtbewohner sind vereinfacht."],
   75: ["Gespeichertes Aussehen", "Spielstände behalten Gesichtszüge, Haarfarbe und Kleiderfarbe. Ältere Spielstände verwenden Standardwerte."],
   74: ["Wollfarben", "Die Startkleidung gibt es in drei Farbtönen nach Olive, Krapp und Färberwaid."],
