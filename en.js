@@ -1,4 +1,13 @@
 window.notes.en={
+  76: ["From portrait to street", "The most detailed model stays in the creator. Distant townsfolk use simpler heads and hair."],
+  75: ["Saved appearance", "Saves retain facial features, hair colour and clothing dye. Older saves use defaults."],
+  74: ["Wool dyes", "Starting clothes come in three shades inspired by olive, madder and woad."],
+  73: ["At rest", "The preview character blinks and gently curls their fingers. These animations respect reduced motion settings."],
+  72: ["Facial features", "Choose classic, angular or soft features. Zoom in to compare jawlines."],
+  71: ["Hair tones", "Choose brown, copper or ash. Hair now fits the new head shape."],
+  70: ["The gaze", "Portraits feature separate eye geometry and more detailed skin texture."],
+  69: ["New anatomy", "Both player characters have new heads and hands at close range, made in Blender with MPFB."],
+  68: ["Portrait lighting", "Skin and eyes respond to light through PBR materials in the creator. Turn the character to see the profile."],
   67: ["Faces of Milan", "Townsfolk, merchants and guards have new faces in 3D. They keep their outfits and headwear. Shading is simplified at a distance.", "The game is now called Crown of Thorns: The Last Confession. We removed the dark box behind the title."],
   66: ["Three distances", "At medium zoom the outfit retains detail while the head uses a simpler mesh. Zooming out switches the whole character to a lighter model."],
   65: ["Wool and leather", "We refined sleeve folds, belt trim and boot shafts. Light now brings out the weave of cloth and the texture of skin."],

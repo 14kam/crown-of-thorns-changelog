@@ -1,5 +1,14 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[76, "2026-12-24", "Od portretu do ulicy", ["Wydajność"], ["Najdokładniejszy model pozostaje w kreatorze. Przy oddaleniu mieszkańcy mają uproszczone głowy i włosy."]],
+[75, "2026-12-24", "Wygląd w zapisie", ["Grafika"], ["Gra zapisuje wybrane rysy, barwę włosów i ubrania. Starsze zapisy korzystają z domyślnego wyglądu."]],
+[74, "2026-12-24", "Barwy wełny", ["Grafika"], ["Strój początkowy ma trzy warianty inspirowane oliwką, marzanną i urzetem."]],
+[73, "2026-12-24", "Ruch w spoczynku", ["Grafika"], ["Postać w podglądzie mruga i lekko zgina palce. Animacje respektują systemowe ograniczenie ruchu."]],
+[72, "2026-12-24", "Rysy twarzy", ["Grafika"], ["W kreatorze wybierzesz klasyczne, wyraziste lub łagodne rysy. Przybliż twarz, aby porównać linię szczęki."]],
+[71, "2026-12-24", "Odcienie włosów", ["Grafika"], ["Wybierz brąz, miedź lub popiel. Dopasowaliśmy włosy do nowego kształtu głowy."]],
+[70, "2026-12-24", "Spojrzenie", ["Grafika"], ["W portrecie oczy mają osobną geometrię, a twarz wyraźniejszą fakturę skóry."]],
+[69, "2026-12-24", "Nowa anatomia", ["Grafika"], ["W zbliżeniu obie postacie gracza mają nowe głowy i dłonie przygotowane w Blenderze z wykorzystaniem MPFB."]],
+[68, "2026-12-24", "Światło portretowe", ["Grafika"], ["W kreatorze skóra i oczy reagują na światło dzięki materiałom PBR. Obróć postać, aby obejrzeć ją z profilu."]],
 [67, "2026-12-24", "Twarze Mediolanu", ["Grafika"], ["Mieszkańcy, handlarze i strażnicy otrzymali nowe twarze w widoku 3D. Zachowali swoje stroje i nakrycia głowy. Z daleka gra używa uproszczonego cieniowania.", "Gra nosi teraz tytuł Crown of Thorns: The Last Confession. Usunęliśmy ciemne tło logo na ekranie startowym."]],
 [66, "2026-12-24", "Trzy odległości", ["Wydajność"], ["Przy średnim zbliżeniu strój zachowuje detale, a głowa korzysta z prostszej siatki. Przy oddaleniu gra wyświetla lżejszą wersję całej postaci."]],
 [65, "2026-12-24", "Wełna i skóra", ["Grafika"], ["Poprawiliśmy fałdy rękawów, wykończenie pasa i cholewki butów. Światło podkreśla teraz splot tkanin i nierówności skóry."]],

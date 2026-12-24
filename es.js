@@ -1,4 +1,13 @@
 window.notes.es={
+  76: ["Del retrato a la calle", "El modelo más detallado se queda en el creador. A distancia se simplifican las cabezas y el pelo de los habitantes."],
+  75: ["Apariencia guardada", "Se guardan los rasgos y el color del pelo y de la ropa. Las partidas anteriores usan los valores predeterminados."],
+  74: ["Tintes de lana", "La ropa inicial ofrece tres tonos inspirados en la oliva, la rubia y el glasto."],
+  73: ["En reposo", "El personaje parpadea y flexiona los dedos en la vista previa. Se respeta la opción de reducir movimiento."],
+  72: ["Rasgos faciales", "Elige rasgos clásicos, marcados o suaves. Acerca la cámara para comparar las mandíbulas."],
+  71: ["Tonos de pelo", "Elige castaño, cobre o ceniza. El pelo se ajusta a la nueva forma de la cabeza."],
+  70: ["La mirada", "Los ojos tienen geometría propia y la piel del retrato muestra más detalle."],
+  69: ["Nueva anatomía", "Ambos personajes jugables tienen nuevas cabezas y manos en primer plano, creadas con Blender y MPFB."],
+  68: ["Luz de retrato", "La piel y los ojos reaccionan a la luz en el creador gracias a los materiales PBR. Gira el personaje para ver su perfil."],
   67: ["Rostros de Milán", "Habitantes, mercaderes y guardias tienen rostros nuevos en 3D. Conservan sus trajes y tocados. El sombreado se simplifica a distancia.", "El juego se llama ahora Crown of Thorns: The Last Confession. Eliminamos el fondo negro del logotipo."],
   66: ["Tres distancias", "A media distancia se mantienen los detalles de la ropa y se simplifica la malla de la cabeza. Al alejar la cámara se aligera el modelo entero."],
   65: ["Lana y cuero", "Mejoramos los pliegues de las mangas, el borde del cinturón y las cañas de las botas. La luz resalta el tejido y la textura de la piel."],

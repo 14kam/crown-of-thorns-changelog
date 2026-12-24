@@ -1,4 +1,13 @@
 window.notes.it={
+  76: ["Dal ritratto alla strada", "Il modello più dettagliato resta nel creatore. Da lontano le teste e i capelli dei cittadini sono semplificati."],
+  75: ["Aspetto salvato", "I salvataggi conservano lineamenti e colori di abiti e capelli. Quelli precedenti usano i valori predefiniti."],
+  74: ["Tinture della lana", "Gli abiti iniziali hanno tre tinte ispirate a oliva, robbia e guado."],
+  73: ["A riposo", "Il personaggio in anteprima batte le palpebre e piega le dita. Le animazioni rispettano la preferenza di movimento ridotto."],
+  72: ["Lineamenti", "Scegli tratti classici, marcati o delicati. Avvicina la visuale per confrontare le mandibole."],
+  71: ["Colori dei capelli", "Scegli castano, rame o cenere. I capelli seguono la nuova forma della testa."],
+  70: ["Lo sguardo", "Gli occhi hanno una geometria propria e la pelle del ritratto mostra più dettagli."],
+  69: ["Nuova anatomia", "Entrambi i personaggi giocabili hanno nuove teste e mani in primo piano, realizzate con Blender e MPFB."],
+  68: ["Luce del ritratto", "Nel creatore pelle e occhi reagiscono alla luce grazie ai materiali PBR. Ruota il personaggio per vederne il profilo."],
   67: ["Volti di Milano", "Cittadini, mercanti e guardie hanno nuovi volti in 3D. Conservano abiti e copricapi. L’ombreggiatura si semplifica a distanza.", "Il gioco si chiama ora Crown of Thorns: The Last Confession. Abbiamo rimosso lo sfondo nero del logo."],
   66: ["Tre distanze", "A media distanza gli abiti restano dettagliati mentre la testa usa una geometria più semplice. Da lontano si alleggerisce l’intero modello."],
   65: ["Lana e cuoio", "Abbiamo rifinito le pieghe delle maniche, il bordo della cintura e i gambali degli stivali. La luce mette in risalto la trama dei tessuti e la grana della pelle."],

@@ -1,4 +1,13 @@
 window.notes.de={
+  76: ["Vom Porträt zur Straße", "Das feinste Modell bleibt im Editor. Köpfe und Haare entfernter Stadtbewohner sind vereinfacht."],
+  75: ["Gespeichertes Aussehen", "Spielstände behalten Gesichtszüge, Haarfarbe und Kleiderfarbe. Ältere Spielstände verwenden Standardwerte."],
+  74: ["Wollfarben", "Die Startkleidung gibt es in drei Farbtönen nach Olive, Krapp und Färberwaid."],
+  73: ["In Ruhe", "Die Figur blinzelt in der Vorschau und beugt leicht die Finger. Die Einstellung für reduzierte Bewegung wird berücksichtigt."],
+  72: ["Gesichtszüge", "Wähle klassische, markante oder weiche Züge. Vergleiche die Kieferlinie in der Nahansicht."],
+  71: ["Haartöne", "Braun, Kupfer oder Aschgrau stehen zur Wahl. Das Haar passt sich der neuen Kopfform an."],
+  70: ["Der Blick", "Im Porträt haben die Augen eigene Geometrie und die Haut mehr Struktur."],
+  69: ["Neue Anatomie", "Beide Spielfiguren haben in der Nahansicht neue Köpfe und Hände aus Blender und MPFB."],
+  68: ["Porträtlicht", "Im Editor reagieren Haut und Augen dank PBR-Materialien auf Licht. Drehe die Figur für die Profilansicht."],
   67: ["Gesichter Mailands", "Einwohner, Händler und Wachen haben in 3D neue Gesichter. Kleidung und Kopfbedeckungen bleiben erhalten. In der Ferne wird die Schattierung vereinfacht.", "Das Spiel heißt jetzt Crown of Thorns: The Last Confession. Der dunkle Kasten hinter dem Titel wurde entfernt."],
   66: ["Drei Entfernungen", "Bei mittlerem Zoom bleibt die Kleidung detailliert, während der Kopf weniger Polygone benötigt. Aus der Ferne wird die ganze Figur vereinfacht."],
   65: ["Wolle und Leder", "Ärmelfalten, Gürtelbesatz und Stiefelschäfte wurden verfeinert. Das Licht betont die Struktur von Stoff und Haut."],

@@ -1,4 +1,13 @@
 window.notes.fr={
+  76: ["Du portrait à la rue", "Le modèle le plus détaillé reste dans le créateur. Au loin, les têtes et cheveux des habitants sont simplifiés."],
+  75: ["Apparence sauvegardée", "Les sauvegardes conservent les traits et les couleurs des cheveux et des vêtements. Les anciennes utilisent les valeurs par défaut."],
+  74: ["Teintures de laine", "Les vêtements de départ se déclinent en trois teintes inspirées de l’olive, de la garance et du pastel."],
+  73: ["Au repos", "Le personnage cligne des yeux et plie légèrement les doigts dans l’aperçu. Ces gestes respectent le réglage de réduction des animations."],
+  72: ["Traits du visage", "Choisissez des traits classiques, marqués ou doux. Zoomez pour comparer les mâchoires."],
+  71: ["Teintes de cheveux", "Choisissez brun, cuivre ou cendré. La coiffure épouse la nouvelle forme du crâne."],
+  70: ["Le regard", "Les yeux ont leur propre géométrie et la peau du portrait gagne en détail."],
+  69: ["Nouvelle anatomie", "Les deux personnages jouables ont de nouvelles têtes et mains en gros plan, créées avec Blender et MPFB."],
+  68: ["Éclairage du portrait", "Dans le créateur, la peau et les yeux réagissent à la lumière grâce aux matériaux PBR. Faites pivoter le personnage pour voir son profil."],
   67: ["Visages de Milan", "Les habitants, les marchands et les gardes ont de nouveaux visages en 3D. Ils conservent leurs habits et leurs coiffes. Les ombres sont simplifiées à distance.", "Le jeu s’appelle désormais Crown of Thorns: The Last Confession. Le fond noir du logo a été retiré."],
   66: ["Trois distances", "À distance moyenne, les habits restent détaillés et la tête utilise un maillage simplifié. Plus loin, le modèle entier est allégé."],
   65: ["Laine et cuir", "Les plis des manches, les finitions de la ceinture et les tiges des bottes ont été affinés. La lumière souligne le tissage et le grain de la peau."],
