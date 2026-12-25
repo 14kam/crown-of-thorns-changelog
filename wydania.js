@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[83, "2026-12-25", "Oblicza wędrowców", ["Grafika", "Interfejs"], ["W kreatorze wybierz piegi, ogorzałą cerę lub bladą twarz z podkrążonymi oczami. Skorygowaliśmy proporcje szyi, tekstury pancerzy, fałdy i ruch mokrej peleryny.", "Kółkiem lub gestem dwóch palców przybliżysz widok do 700%. Usunęliśmy przyciski zoomu. Znak gry zyskał głębię w menu i trafił do kroniki.", "Nowe postacie otrzymują 100 sztuk złota. Ziół szukaj za murami Mediolanu."]],
 [82, "2026-12-25", "Pancerze Mediolanu", ["Grafika", "Interfejs"], ["Stalowy kirys ma teraz zachodzące na siebie płyty, brygantyna rzędy nitów, a skórzany kaftan poprzeczne zapięcia. Po zmianie pancerza bohater zachowuje swoją sylwetkę.", "W kreatorze 3D możesz przymierzyć każdy z trzech pancerzy. Przygodę nadal zaczynasz w zwykłym ubraniu i z pustym plecakiem."]],
 [81, "2026-12-24", "Strój wędrowca", ["Grafika"], ["Poprawiliśmy układ fałd na rękawach i płaszczu, lniany kołnierz oraz kształt butów. Przy pasie nosisz teraz małą ozdobną sakiewkę."]],
 [80, "2026-12-24", "Ślady na twarzy", ["Grafika"], ["W kreatorze możesz wybrać naturalną cerę, bliznę na policzku lub zmarszczki. W zbliżeniu widać drobną fakturę skóry. Wybór jest zapisywany z postacią."]],

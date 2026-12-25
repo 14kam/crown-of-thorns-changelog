@@ -1,4 +1,5 @@
 window.notes.es={
+  83: ["Rostros de viajeros", "Elige pecas, piel curtida o tez pálida con ojeras. Ajustamos las proporciones del cuello, las texturas de las armaduras, los pliegues y el movimiento de la capa mojada.", "Acerca la vista hasta un 700 % con la rueda o dos dedos. Retiramos los botones de zoom. El logotipo tiene más relieve en el menú y aparece en la crónica.", "Los personajes nuevos reciben 100 monedas de oro. Busca hierbas fuera de las murallas de Milán."],
   82: ["Armaduras de Milán", "La coraza de acero tiene placas superpuestas, la brigantina luce hileras de remaches y el jubón de cuero lleva correas transversales. Tu complexión se mantiene al cambiar de armadura.", "Puedes probarte las tres armaduras en el creador de personajes 3D. Sigues empezando con ropa sencilla y la mochila vacía."],
   81: ["Ropa de viaje", "Retocamos los pliegues de las mangas y la capa, el cuello de lino y las botas. Del cinturón cuelga una pequeña bolsa decorativa."],
   80: ["Huellas del tiempo", "Elige piel natural, una cicatriz en la mejilla o arrugas. Acerca la cámara para apreciar la textura de la piel. La elección se guarda con el personaje."],
