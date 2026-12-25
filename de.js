@@ -1,4 +1,5 @@
 window.notes.de={
+  82: ["Mailänder Rüstungen", "Der Stahlharnisch hat überlappende Platten, die Brigantine hat Nietenreihen und das Lederwams hat Querriemen. Dein Körperbau bleibt beim Rüstungswechsel erhalten.", "In der 3D-Charaktererstellung kannst du alle drei Rüstungen anprobieren. Du beginnst weiterhin in einfacher Kleidung mit leerem Rucksack."],
   81: ["Reisekleidung", "Ärmel und Mantel fallen natürlicher. Leinenkragen und Stiefel wurden überarbeitet. Am Gürtel hängt ein kleiner Zierbeutel."],
   80: ["Spuren der Zeit", "Wähle natürliche Haut, eine Wangennarbe oder Falten. In der Nahansicht ist die feine Hautstruktur sichtbar. Die Wahl wird gespeichert."],
   79: ["Strähnen und Bart", "Das Haar fällt asymmetrisch. Im Porträt passen sich Brauen und Bartstoppeln den gewählten Gesichtszügen an."],

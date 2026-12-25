@@ -1,4 +1,5 @@
 window.notes.it={
+  82: ["Armature di Milano", "La corazza d’acciaio ha piastre sovrapposte, la brigantina ha file di rivetti e il farsetto di cuoio ha cinghie trasversali. La corporatura resta la stessa quando cambi armatura.", "Puoi provare le tre armature durante la creazione del personaggio in 3D. Inizi sempre con abiti semplici e lo zaino vuoto."],
   81: ["Abiti da viaggio", "Abbiamo rifinito le pieghe delle maniche e del mantello, il colletto di lino e gli stivali. Alla cintura pende una piccola scarsella decorativa."],
   80: ["Segni del tempo", "Scegli pelle naturale, una cicatrice sulla guancia o rughe. Avvicinati per vedere la grana della pelle. La scelta viene salvata con il personaggio."],
   79: ["Ciocche e barba", "I capelli cadono in modo asimmetrico. Nel ritratto sopracciglia e barba corta seguono i lineamenti scelti."],

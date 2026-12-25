@@ -1,4 +1,5 @@
 window.notes.fr={
+  82: ["Armures de Milan", "La cuirasse en acier présente des plaques superposées, la brigandine des rangées de rivets et le pourpoint de cuir des sangles horizontales. Votre silhouette reste la même quand vous changez d’armure.", "Essayez les trois armures dans le créateur de personnage 3D. Vous commencez toujours en tenue simple, sac à dos vide."],
   81: ["Tenue de voyage", "Les plis des manches et de la cape, le col en lin et les bottes ont été retravaillés. Une petite bourse décorative pend à la ceinture."],
   80: ["Marques du temps", "Choisissez une peau naturelle, une cicatrice sur la joue ou des rides. Zoomez pour voir le grain de la peau. Le choix est sauvegardé."],
   79: ["Mèches et barbe", "Les cheveux tombent de façon asymétrique. Dans le portrait, les sourcils et la barbe courte suivent les traits choisis."],

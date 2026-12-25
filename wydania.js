@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[82, "2026-12-25", "Pancerze Mediolanu", ["Grafika", "Interfejs"], ["Stalowy kirys ma teraz zachodzące na siebie płyty, brygantyna rzędy nitów, a skórzany kaftan poprzeczne zapięcia. Po zmianie pancerza bohater zachowuje swoją sylwetkę.", "W kreatorze 3D możesz przymierzyć każdy z trzech pancerzy. Przygodę nadal zaczynasz w zwykłym ubraniu i z pustym plecakiem."]],
 [81, "2026-12-24", "Strój wędrowca", ["Grafika"], ["Poprawiliśmy układ fałd na rękawach i płaszczu, lniany kołnierz oraz kształt butów. Przy pasie nosisz teraz małą ozdobną sakiewkę."]],
 [80, "2026-12-24", "Ślady na twarzy", ["Grafika"], ["W kreatorze możesz wybrać naturalną cerę, bliznę na policzku lub zmarszczki. W zbliżeniu widać drobną fakturę skóry. Wybór jest zapisywany z postacią."]],
 [79, "2026-12-24", "Kosmyki i zarost", ["Grafika"], ["Włosy układają się asymetrycznie. W portrecie brwi i krótki zarost dopasowują się do wybranych rysów twarzy."]],

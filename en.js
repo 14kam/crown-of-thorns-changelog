@@ -1,4 +1,5 @@
 window.notes.en={
+  82: ["Armour of Milan", "The steel cuirass now has overlapping plates, the brigandine has rows of rivets and the leather jerkin has horizontal straps. Your build stays the same when you change armour.", "Try on all three suits in the 3D character creator. You still start in plain clothes with an empty backpack."],
   81: ["Traveller’s attire", "We refined the folds on the sleeves and cloak, the linen collar and the shape of the boots. A small decorative purse hangs from the belt."],
   80: ["Marks of time", "Choose natural skin, a cheek scar or wrinkles in the creator. Zoom in to see fine skin texture. Your choice is saved with the character."],
   79: ["Locks and stubble", "Hair falls asymmetrically. Portrait brows and short facial hair follow your chosen features."],
