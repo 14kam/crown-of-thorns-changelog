@@ -1,4 +1,5 @@
 window.notes.en={
+  98: ["Smoother steps and steadier shoulders", "The foot rolls from heel to toe. Knees extend more smoothly and the shoulders and weapons on the back sway less.", "Sprinting is 12% faster and drains 25% less stamina per second. Walking speed is unchanged."],
   97: ["Walking speed and softer tracks", "Full walking speed is up 18%. Clicking farther away increases the pace up to six tiles. Sprint speed is unchanged.", "Knees and feet stay closer to the body. Boot prints are smaller and fainter."],
   96: ["Strides and footprints", "The hero keeps both feet closer to the body and brings the knees less far forward when walking and sprinting. Speed and cadence are unchanged.", "On wet ground each boot leaves a print beneath its sole as it touches down."],
   95: ["Sprint and weapon weight", "Sprinting is 30% faster. The hero takes longer strides and leans forward less. Walking speed is unchanged.", "Swing and recovery vary by weapon. The hero shifts weight when striking, bends the shield arm on impact and reacts to the direction and strength of hits. Damage and hit timing are unchanged."],
