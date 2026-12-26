@@ -1,4 +1,5 @@
 window.notes.en={
+  107: ["Meadows and roadsides","Grass, sand and paths blend more softly, with pebbles, leaves and twigs underfoot. Grass grows in clumps and bends more gently. Herbs vary in size and tilt, sway in the wind and darken under tree shadows."],
   106: ["Crossbow and quiver","Select the crossbow in either set to load bolts. A quiver in your backpack is equipped automatically. The ammo counter now appears on the backpack icon."],
   105: ["Post-load fix","Fixed a frame-rate reporting error that interrupted gameplay after a few seconds following removal of 2D mode. Existing saves remain compatible."],
   104: ["Bow, crossbow and 3D preview","Buy bows, crossbows and five ammo types in packs of eight. Equip a quiver and load up to 24 arrows or 16 bolts.","Stop to shoot. Obstacles block shots. Each projectile has a 40% chance of recovery after combat. The hero switches to a spare melee set at close range.","Inventory uses the creator’s 3D view. Drag to rotate and pinch or scroll to zoom. Improved spare weapon placement, distant hair and shaved heads. Removed 2D mode. WebGL 2 required."],
