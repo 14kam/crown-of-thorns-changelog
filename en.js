@@ -1,4 +1,5 @@
 window.notes.en={
+  99: ["Hands, shadows and moonlight", "Hands follow the forearms while running. The wrist turns when wiping the face or adjusting the belt.", "Hair covers the back of the head more fully. Stowed two-handed weapons sit closer to the back.", "Herbs darken in tree shadows. Moonlight forms a more visible trail across ripples on lakes at night."],
   98: ["Smoother steps and steadier shoulders", "The foot rolls from heel to toe. Knees extend more smoothly and the shoulders and weapons on the back sway less.", "Sprinting is 12% faster and drains 25% less stamina per second. Walking speed is unchanged."],
   97: ["Walking speed and softer tracks", "Full walking speed is up 18%. Clicking farther away increases the pace up to six tiles. Sprint speed is unchanged.", "Knees and feet stay closer to the body. Boot prints are smaller and fainter."],
   96: ["Strides and footprints", "The hero keeps both feet closer to the body and brings the knees less far forward when walking and sprinting. Speed and cadence are unchanged.", "On wet ground each boot leaves a print beneath its sole as it touches down."],
