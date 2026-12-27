@@ -1,4 +1,5 @@
 window.notes.fr={
+  108.1: ["Végétation et bois en HD","Huit variantes d’arbres et cinq plantes ont de nouveaux graphismes. Le zoom révèle les brins d’herbe et les veines du bois. Les textures du sol sont en 2K ou en 4K selon l’appareil et les réglages."],
   108: ["Les forêts vivantes de Lombardie","Les arbres varient en taille et en couleur. Les rafales agitent les cimes et leurs ombres. Les troncs restent fixes et les arbres s’estompent plus doucement devant le héros. Racines, mousse, fougères, buissons, champignons, feuilles et troncs couchés couvrent le sol."],
   107: ["Prairies et bords de chemin","Les transitions entre herbe, sable et chemins sont plus douces. Cailloux, feuilles et brindilles parsèment le sol. L’herbe pousse en touffes et plie doucement. Les plantes varient en taille et en inclinaison, ondulent au vent et s’assombrissent sous les arbres."],
   106: ["Arbalète et carquois","Sélectionnez l’arbalète dans l’un des deux ensembles pour charger des carreaux. Le carquois du sac est équipé automatiquement. Le compteur de munitions apparaît sur l’icône du sac."],

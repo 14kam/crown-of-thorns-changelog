@@ -1,4 +1,5 @@
 window.notes.en={
+  108.1: ["HD foliage and timber","New artwork for eight tree variants and five herbs. Zoom in to reveal extra grass blades and wood grain. Ground textures use 2K or 4K depending on device and settings."],
   108: ["Living forests of Lombardy","Trees vary in size and colour. Gusts ripple through crowns and shadows while trunks stay anchored. Trees fade more smoothly around the hero. Look for roots, moss, ferns, shrubs, mushrooms, dry leaves and fallen logs."],
   107: ["Meadows and roadsides","Grass, sand and paths blend more softly, with pebbles, leaves and twigs underfoot. Grass grows in clumps and bends more gently. Herbs vary in size and tilt, sway in the wind and darken under tree shadows."],
   106: ["Crossbow and quiver","Select the crossbow in either set to load bolts. A quiver in your backpack is equipped automatically. The ammo counter now appears on the backpack icon."],

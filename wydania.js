@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[108.1,"2026-12-27","Przyroda i drewno w HD",["Grafika"],["Nowe grafiki ośmiu wariantów drzew i pięciu ziół. Przy zbliżeniu widać dodatkową warstwę źdźbeł trawy i słojów desek. Tekstury podłoża korzystają z wariantu 2K lub 4K zależnie od urządzenia i ustawień."]],
 [108,"2026-12-27","Żyjące lasy Lombardii",["Grafika"],["Drzewa różnią się rozmiarem i barwą. Podmuchy poruszają koronami i ich cieniami przy nieruchomych pniach. Bohater płynniej wyłania się zza drzew. Wśród korzeni i mchu pojawiły się paprocie, krzewy, grzyby, suche liście i powalone pnie."]],
 [107,"2026-12-26","Łąki i pobocza Lombardii",["Grafika"],["Trawa, piasek i drogi łączą się łagodniej. Na ziemi pojawiły się kamyki, suche liście i gałązki. Trawa rośnie w kępach i delikatniej ugina się pod stopami. Zioła różnią się wielkością i nachyleniem, poruszają się z wiatrem i mocniej ciemnieją w cieniu drzew."]],
 [106,"2026-12-26","Kusza i kołczan",["Poprawki"],["Wybierz kuszę w dowolnym zestawie i kliknij „Załaduj bełty”. Gra sama zakłada kołczan z plecaka. Licznik amunicji jest teraz na ikonie plecaka."]],

@@ -1,4 +1,5 @@
 window.notes.es={
+  108.1: ["Vegetación y madera en HD","Nuevos gráficos para ocho variantes de árboles y cinco hierbas. El zoom revela briznas y vetas de madera. Las texturas del suelo usan 2K o 4K según el dispositivo y los ajustes."],
   108: ["Bosques vivos de Lombardía","Los árboles varían en tamaño y color. Las ráfagas mueven las copas y sus sombras sin desplazar los troncos. Los árboles se desvanecen con suavidad ante el héroe. Hay raíces, musgo, helechos, arbustos, setas, hojas secas y troncos caídos."],
   107: ["Prados y caminos","La hierba, la arena y los caminos se mezclan con más suavidad. Hay piedras, hojas y ramitas en el suelo. La hierba crece en matas y se dobla suavemente. Las plantas varían de tamaño e inclinación, se mecen al viento y se oscurecen a la sombra de los árboles."],
   106: ["Ballesta y carcaj","Selecciona la ballesta en cualquiera de los dos conjuntos para cargar virotes. El carcaj de la mochila se equipa automáticamente. La munición se muestra en el icono de la mochila."],
