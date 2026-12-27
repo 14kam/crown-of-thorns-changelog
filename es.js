@@ -1,4 +1,5 @@
 window.notes.es={
+  108: ["Bosques vivos de Lombardía","Los árboles varían en tamaño y color. Las ráfagas mueven las copas y sus sombras sin desplazar los troncos. Los árboles se desvanecen con suavidad ante el héroe. Hay raíces, musgo, helechos, arbustos, setas, hojas secas y troncos caídos."],
   107: ["Prados y caminos","La hierba, la arena y los caminos se mezclan con más suavidad. Hay piedras, hojas y ramitas en el suelo. La hierba crece en matas y se dobla suavemente. Las plantas varían de tamaño e inclinación, se mecen al viento y se oscurecen a la sombra de los árboles."],
   106: ["Ballesta y carcaj","Selecciona la ballesta en cualquiera de los dos conjuntos para cargar virotes. El carcaj de la mochila se equipa automáticamente. La munición se muestra en el icono de la mochila."],
   105: ["Corrección tras la carga","Se corrigió un fallo del contador de FPS que interrumpía la partida a los pocos segundos tras retirar el modo 2D. Las partidas guardadas siguen siendo compatibles."],

@@ -1,4 +1,5 @@
 window.notes.en={
+  108: ["Living forests of Lombardy","Trees vary in size and colour. Gusts ripple through crowns and shadows while trunks stay anchored. Trees fade more smoothly around the hero. Look for roots, moss, ferns, shrubs, mushrooms, dry leaves and fallen logs."],
   107: ["Meadows and roadsides","Grass, sand and paths blend more softly, with pebbles, leaves and twigs underfoot. Grass grows in clumps and bends more gently. Herbs vary in size and tilt, sway in the wind and darken under tree shadows."],
   106: ["Crossbow and quiver","Select the crossbow in either set to load bolts. A quiver in your backpack is equipped automatically. The ammo counter now appears on the backpack icon."],
   105: ["Post-load fix","Fixed a frame-rate reporting error that interrupted gameplay after a few seconds following removal of 2D mode. Existing saves remain compatible."],

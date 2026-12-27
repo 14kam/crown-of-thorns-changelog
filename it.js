@@ -1,4 +1,5 @@
 window.notes.it={
+  108: ["I boschi vivi della Lombardia","Gli alberi variano per dimensione e colore. Le raffiche muovono chiome e ombre mentre i tronchi restano fermi. Gli alberi sfumano più dolcemente davanti al protagonista. Tra le radici si trovano muschio, felci, arbusti, funghi, foglie secche e tronchi caduti."],
   107: ["Prati e sentieri","Erba, sabbia e sentieri si fondono più dolcemente. Sul terreno compaiono sassolini, foglie e rametti. L’erba cresce a ciuffi e si piega delicatamente. Le piante variano per dimensione e inclinazione, ondeggiano al vento e si scuriscono all’ombra degli alberi."],
   106: ["Balestra e faretra","Seleziona la balestra in uno dei due set per caricare i quadrelli. La faretra nello zaino viene equipaggiata automaticamente. Il contatore delle munizioni appare sull’icona dello zaino."],
   105: ["Correzione dopo il caricamento","Risolto un errore del contatore FPS che interrompeva il gioco dopo pochi secondi in seguito alla rimozione della modalità 2D. I salvataggi restano compatibili."],

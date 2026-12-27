@@ -1,4 +1,5 @@
 window.notes.fr={
+  108: ["Les forêts vivantes de Lombardie","Les arbres varient en taille et en couleur. Les rafales agitent les cimes et leurs ombres. Les troncs restent fixes et les arbres s’estompent plus doucement devant le héros. Racines, mousse, fougères, buissons, champignons, feuilles et troncs couchés couvrent le sol."],
   107: ["Prairies et bords de chemin","Les transitions entre herbe, sable et chemins sont plus douces. Cailloux, feuilles et brindilles parsèment le sol. L’herbe pousse en touffes et plie doucement. Les plantes varient en taille et en inclinaison, ondulent au vent et s’assombrissent sous les arbres."],
   106: ["Arbalète et carquois","Sélectionnez l’arbalète dans l’un des deux ensembles pour charger des carreaux. Le carquois du sac est équipé automatiquement. Le compteur de munitions apparaît sur l’icône du sac."],
   105: ["Correctif après chargement","Correction du compteur d’images par seconde qui interrompait le jeu après quelques secondes depuis la suppression du mode 2D. Les sauvegardes restent compatibles."],
