@@ -1,4 +1,5 @@
 window.notes.es={
+  120: ["Las calles de Milán","Los adoquines tienen bordes irregulares y muestran huellas de ruedas de carro. La tierra se funde con la hierba en los márgenes. Entre las piedras crecen musgo y pequeñas matas de hierba. El juego reutiliza los parámetros de las gotas de lluvia."],
   119: ["Las fachadas de Milán","El desgaste del enlucido deja algunos ladrillos a la vista. La humedad en la base de los muros se acentúa tras la lluvia. Las vetas siguen la longitud de las vigas. Las ventanas tienen alféizares más profundos y contraventanas con herrajes abiertas en distintos ángulos."],
   118: ["Los tejados de Milán","Las tejas de barro tienen un perfil curvo y las pizarras se colocan en filas alternadas. La separación se adapta a la pendiente. Las cumbreras y limatesas llevan tejas de remate y los aleros muestran leves rastros de musgo y humedad."],
   117: ["Milán en imágenes","Los pisos y tejados tienen proporciones más variadas. La oscuridad sigue un contorno uniforme en las cuevas. Usa la cámara o F8 para guardar un PNG sin interfaz. Los editores pueden publicar imágenes por separado en la galería mediante GitHub."],

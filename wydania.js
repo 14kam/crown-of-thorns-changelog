@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[120,"2026-12-28","Ulice Mediolanu",["Grafika","Wydajność"],["Na bruku widać nierówne krawędzie kamieni i ślady kół wozów. Przy poboczach ziemia łagodniej przechodzi w trawę, a w szczelinach pojawiły się mech i drobne kępki trawy. Gra ponownie wykorzystuje obliczone parametry kropli deszczu."]],
 [119,"2026-12-28","Fasady Mediolanu",["Grafika"],["Spod zużytego tynku miejscami wyłania się cegła. Wilgoć przy fundamentach jest wyraźniejsza po deszczu. Belki mają słoje biegnące wzdłuż drewna. Okna zyskały głębsze parapety oraz uchylone pod różnymi kątami okiennice z okuciami."]],
 [118,"2026-12-28","Dachy Mediolanu",["Grafika"],["Gliniane dachówki mają zaokrąglony profil, a płytki łupkowe układają się w przesunięte rzędy. Odstępy między rzędami zależą od nachylenia połaci. Na kalenicach i narożach pojawiły się gąsiory, a przy okapach delikatne ślady mchu i wilgoci."]],
 [117,"2026-12-28","Mediolan w kadrze",["Grafika","Interfejs"],["Domy mają bardziej zróżnicowane proporcje pięter i dachów. W jaskiniach ciemność równo otacza skały. Użyj aparatu lub F8, by zapisać PNG bez interfejsu. Wybrane zdjęcia można osobno opublikować przez GitHub w galerii kroniki."]],

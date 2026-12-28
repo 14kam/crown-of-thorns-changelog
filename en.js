@@ -1,4 +1,5 @@
 window.notes.en={
+  120: ["The streets of Milan","Cobbles have irregular edges and cart wheels have worn tracks into the streets. Dirt blends into grass along the verges, with moss and tufts of grass between stones. The game now reuses raindrop parameters."],
   119: ["The façades of Milan","Worn plaster reveals patches of brickwork. Damp at the base of buildings deepens after rain. Grain follows the length of timber beams. Windows have deeper sills and shutters with fittings, set at different angles."],
   118: ["The rooftops of Milan","Clay tiles have a curved profile and slate tiles form staggered rows. The spacing follows the slope of each roof. Ridge caps cover the peaks and hips, with traces of moss and damp along the eaves."],
   117: ["Milan in focus","Houses have more varied storey and roof proportions. Darkness follows an even contour along cave rocks. Use the camera or F8 to save a PNG without the interface. Editors can publish selected images separately via GitHub in the patch notes gallery."],

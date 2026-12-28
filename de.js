@@ -1,4 +1,5 @@
 window.notes.de={
+  120: ["Die Straßen Mailands","Pflastersteine haben unregelmäßige Kanten und Wagenräder hinterlassen Spuren im Straßenbelag. Am Wegesrand geht die Erde sanfter ins Gras über. In den Fugen wachsen Moos und Grasbüschel. Das Spiel verwendet berechnete Werte für Regentropfen erneut."],
   119: ["Mailands Fassaden","Unter verwittertem Putz kommen stellenweise Ziegel zum Vorschein. Nach Regen tritt die Feuchtigkeit am Sockel stärker hervor. Die Maserung folgt der Länge der Holzbalken. Die Fenster haben tiefere Simse und unterschiedlich weit geöffnete Läden mit Beschlägen."],
   118: ["Die Dächer Mailands","Tonziegel haben ein gewölbtes Profil, Schieferplatten liegen in versetzten Reihen. Die Abstände richten sich nach der Dachneigung. Firstziegel bedecken Firste und Grate. An den Traufen zeigen sich Spuren von Moos und Feuchtigkeit."],
   117: ["Mailand im Bild","Geschosse und Dächer haben vielfältigere Proportionen. In Höhlen folgt die Dunkelheit einer gleichmäßigen Felskontur. Mit Kamera oder F8 ein PNG ohne Oberfläche speichern. Redakteure können Bilder separat über GitHub in der Galerie veröffentlichen."],
