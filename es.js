@@ -1,4 +1,5 @@
 window.notes.es={
+  111: ["Luz y sombra","Las sombras bajo las botas siguen cada paso. El suelo tiñe sutilmente a los personajes y su equipo. Se han mejorado las sombras de cimientos y plantas. En ULTRA, el clima modula la suavidad de las sombras y la calidad adaptativa reduce antes las muestras cuando aumenta la carga."],
   110: ["Lluvia, barro y seis idiomas","Elige el idioma al pie del menú. El juego recuerda tu elección y abre la crónica en ese idioma. El logo conserva sus proporciones. Los caminos se embarran, el adoquinado se seca antes y la lluvia ondula los reflejos."],
   109: ["Hierba, pantanos y reflejos","Al acercar la cámara, la hierba sigue el tipo de terreno. Los pantanos tienen bordes suaves. Ríos y lagos presentan olas distintas, orillas más suaves y un reflejo lunar más amplio. La reducción automática de resolución aligera el cálculo de iluminación."],
   108.1: ["Vegetación y madera en HD","Nuevos gráficos para ocho variantes de árboles y cinco hierbas. El zoom revela briznas y vetas de madera. Las texturas del suelo usan 2K o 4K según el dispositivo y los ajustes."],

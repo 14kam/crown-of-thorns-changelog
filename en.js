@@ -1,4 +1,5 @@
 window.notes.en={
+  111: ["Light and shadow","Shadows under boots follow each step. Terrain subtly tints characters and equipment. Shadows around foundations and plants are more natural. In ULTRA, weather affects shadow softness and adaptive quality reduces the sample count sooner under load."],
   110: ["Rain, mud and six languages","Choose your language at the bottom of the menu. The game remembers it and opens the chronicle in that language. The logo keeps its proportions. Dirt roads turn muddy, puddles drain faster on paving and rain disturbs reflections."],
   109: ["Grass, marshes and reflections","Close-up grass detail follows the terrain type. Marsh edges blend gradually. Rivers and lakes have distinct waves, smoother shores and broader moonlight reflections. Lighting uses fewer samples at reduced automatic resolution."],
   108.1: ["HD foliage and timber","New artwork for eight tree variants and five herbs. Zoom in to reveal extra grass blades and wood grain. Ground textures use 2K or 4K depending on device and settings."],

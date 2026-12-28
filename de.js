@@ -1,4 +1,5 @@
 window.notes.de={
+  111: ["Licht und Schatten","Schatten unter den Stiefeln folgen jedem Schritt. Der Boden färbt das Licht auf Figuren und Ausrüstung leicht ein. Schatten an Fundamenten und Pflanzen wurden verfeinert. In ULTRA beeinflusst das Wetter die Schattenweichheit und die automatische Qualität reduziert bei Last früher die Abtastungen."],
   110: ["Regen, Schlamm und sechs Sprachen","Wähle unten im Menü deine Sprache. Die Wahl gilt auch für die Chronik und wird gespeichert. Das Logo behält seine Proportionen. Wege werden schlammig, Pflaster trocknet schneller und Regen verzerrt Spiegelungen."],
   109: ["Gras, Sümpfe und Spiegelungen","Grasdetails beim Zoomen folgen dem Bodentyp. Sümpfe haben weichere Ränder. Flüsse und Seen zeigen unterschiedliche Wellen, sanftere Ufer und breitere Mondreflexe. Bei automatisch gesenkter Auflösung benötigt das Licht weniger Abtastungen."],
   108.1: ["Pflanzen und Holz in HD","Neue Grafiken für acht Baumvarianten und fünf Kräuter. Beim Heranzoomen erscheinen Grashalme und Holzmaserung. Die Bodentexturen nutzen je nach Gerät und Einstellungen 2K oder 4K."],

@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[111,"2026-12-28","Światło i cień",["Grafika","Wydajność"],["Cienie pod butami podążają za krokiem. Podłoże delikatnie barwi światło na postaciach i wyposażeniu. Poprawiono cienie przy fundamentach i roślinach. W trybie ULTRA pogoda wpływa na miękkość cieni, a przy spadku wydajności gra wcześniej ogranicza liczbę próbek."]],
 [110,"2026-12-28","Deszcz, błoto i sześć języków",["Grafika","Interfejs"],["Wybierz język na dole menu. Gra zapamięta wybór i otworzy kronikę w tym samym języku. Logo ma stałe proporcje. Na rozmokłych drogach pojawia się błoto, kałuże szybciej znikają z bruku, a deszcz marszczy odbicia."]],
 [109,"2026-12-28","Trawa, mokradła i odbicia na wodzie",["Grafika","Wydajność"],["Przy zbliżeniu szczegóły trawy zależą od rodzaju terenu. Bagna mają łagodniejsze krawędzie. Rzeki i jeziora inaczej falują, brzegi są płynniejsze, a księżyc rzuca szerszy refleks. Przy obniżonej automatycznie rozdzielczości gra ogranicza koszt oświetlenia."]],
 [108.1,"2026-12-27","Przyroda i drewno w HD",["Grafika"],["Nowe grafiki ośmiu wariantów drzew i pięciu ziół. Przy zbliżeniu widać dodatkową warstwę źdźbeł trawy i słojów desek. Tekstury podłoża korzystają z wariantu 2K lub 4K zależnie od urządzenia i ustawień."]],
