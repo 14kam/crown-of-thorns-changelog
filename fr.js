@@ -1,4 +1,5 @@
 window.notes.fr={
+  110: ["Pluie, boue et six langues","Choisissez votre langue en bas du menu. Le jeu mémorise ce choix et l’applique à la chronique. Le logo garde ses proportions. Les chemins deviennent boueux, les pavés sèchent plus vite et la pluie trouble les reflets."],
   109: ["Herbe, marais et reflets","Le détail de l’herbe en gros plan dépend du terrain. Les marais ont des contours plus doux. Rivières et lacs ont des vagues distinctes, des rives plus lisses et un reflet lunaire plus large. La réduction automatique de la résolution allège le calcul de l’éclairage."],
   108.1: ["Végétation et bois en HD","Huit variantes d’arbres et cinq plantes ont de nouveaux graphismes. Le zoom révèle les brins d’herbe et les veines du bois. Les textures du sol sont en 2K ou en 4K selon l’appareil et les réglages."],
   108: ["Les forêts vivantes de Lombardie","Les arbres varient en taille et en couleur. Les rafales agitent les cimes et leurs ombres. Les troncs restent fixes et les arbres s’estompent plus doucement devant le héros. Racines, mousse, fougères, buissons, champignons, feuilles et troncs couchés couvrent le sol."],

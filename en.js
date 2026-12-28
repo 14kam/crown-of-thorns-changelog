@@ -1,4 +1,5 @@
 window.notes.en={
+  110: ["Rain, mud and six languages","Choose your language at the bottom of the menu. The game remembers it and opens the chronicle in that language. The logo keeps its proportions. Dirt roads turn muddy, puddles drain faster on paving and rain disturbs reflections."],
   109: ["Grass, marshes and reflections","Close-up grass detail follows the terrain type. Marsh edges blend gradually. Rivers and lakes have distinct waves, smoother shores and broader moonlight reflections. Lighting uses fewer samples at reduced automatic resolution."],
   108.1: ["HD foliage and timber","New artwork for eight tree variants and five herbs. Zoom in to reveal extra grass blades and wood grain. Ground textures use 2K or 4K depending on device and settings."],
   108: ["Living forests of Lombardy","Trees vary in size and colour. Gusts ripple through crowns and shadows while trunks stay anchored. Trees fade more smoothly around the hero. Look for roots, moss, ferns, shrubs, mushrooms, dry leaves and fallen logs."],

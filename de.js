@@ -1,4 +1,5 @@
 window.notes.de={
+  110: ["Regen, Schlamm und sechs Sprachen","Wähle unten im Menü deine Sprache. Die Wahl gilt auch für die Chronik und wird gespeichert. Das Logo behält seine Proportionen. Wege werden schlammig, Pflaster trocknet schneller und Regen verzerrt Spiegelungen."],
   109: ["Gras, Sümpfe und Spiegelungen","Grasdetails beim Zoomen folgen dem Bodentyp. Sümpfe haben weichere Ränder. Flüsse und Seen zeigen unterschiedliche Wellen, sanftere Ufer und breitere Mondreflexe. Bei automatisch gesenkter Auflösung benötigt das Licht weniger Abtastungen."],
   108.1: ["Pflanzen und Holz in HD","Neue Grafiken für acht Baumvarianten und fünf Kräuter. Beim Heranzoomen erscheinen Grashalme und Holzmaserung. Die Bodentexturen nutzen je nach Gerät und Einstellungen 2K oder 4K."],
   108: ["Lebendige Wälder der Lombardei","Bäume variieren in Größe und Farbe. Böen bewegen Kronen und Schatten, die Stämme bleiben fest. Bäume werden vor dem Helden sanfter ausgeblendet. Am Boden wachsen Moose, Farne, Sträucher und Pilze zwischen Wurzeln, Laub und umgestürzten Stämmen."],

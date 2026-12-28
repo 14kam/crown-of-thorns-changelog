@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[110,"2026-12-28","Deszcz, błoto i sześć języków",["Grafika","Interfejs"],["Wybierz język na dole menu. Gra zapamięta wybór i otworzy kronikę w tym samym języku. Logo ma stałe proporcje. Na rozmokłych drogach pojawia się błoto, kałuże szybciej znikają z bruku, a deszcz marszczy odbicia."]],
 [109,"2026-12-28","Trawa, mokradła i odbicia na wodzie",["Grafika","Wydajność"],["Przy zbliżeniu szczegóły trawy zależą od rodzaju terenu. Bagna mają łagodniejsze krawędzie. Rzeki i jeziora inaczej falują, brzegi są płynniejsze, a księżyc rzuca szerszy refleks. Przy obniżonej automatycznie rozdzielczości gra ogranicza koszt oświetlenia."]],
 [108.1,"2026-12-27","Przyroda i drewno w HD",["Grafika"],["Nowe grafiki ośmiu wariantów drzew i pięciu ziół. Przy zbliżeniu widać dodatkową warstwę źdźbeł trawy i słojów desek. Tekstury podłoża korzystają z wariantu 2K lub 4K zależnie od urządzenia i ustawień."]],
 [108,"2026-12-27","Żyjące lasy Lombardii",["Grafika"],["Drzewa różnią się rozmiarem i barwą. Podmuchy poruszają koronami i ich cieniami przy nieruchomych pniach. Bohater płynniej wyłania się zza drzew. Wśród korzeni i mchu pojawiły się paprocie, krzewy, grzyby, suche liście i powalone pnie."]],

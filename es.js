@@ -1,4 +1,5 @@
 window.notes.es={
+  110: ["Lluvia, barro y seis idiomas","Elige el idioma al pie del menú. El juego recuerda tu elección y abre la crónica en ese idioma. El logo conserva sus proporciones. Los caminos se embarran, el adoquinado se seca antes y la lluvia ondula los reflejos."],
   109: ["Hierba, pantanos y reflejos","Al acercar la cámara, la hierba sigue el tipo de terreno. Los pantanos tienen bordes suaves. Ríos y lagos presentan olas distintas, orillas más suaves y un reflejo lunar más amplio. La reducción automática de resolución aligera el cálculo de iluminación."],
   108.1: ["Vegetación y madera en HD","Nuevos gráficos para ocho variantes de árboles y cinco hierbas. El zoom revela briznas y vetas de madera. Las texturas del suelo usan 2K o 4K según el dispositivo y los ajustes."],
   108: ["Bosques vivos de Lombardía","Los árboles varían en tamaño y color. Las ráfagas mueven las copas y sus sombras sin desplazar los troncos. Los árboles se desvanecen con suavidad ante el héroe. Hay raíces, musgo, helechos, arbustos, setas, hojas secas y troncos caídos."],
