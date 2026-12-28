@@ -1,4 +1,5 @@
 window.notes.en={
+  112: ["Morning mist and sunbeams","Mist thickens at dawn and drifts low over marshes until the wind disperses it. Zooming in reveals more ground detail. In ULTRA, sunlight filters through gaps in the canopy. Removed the duplicate fog layer and extended weather transitions."],
   111: ["Light and shadow","Shadows under boots follow each step. Terrain subtly tints characters and equipment. Shadows around foundations and plants are more natural. In ULTRA, weather affects shadow softness and adaptive quality reduces the sample count sooner under load."],
   110: ["Rain, mud and six languages","Choose your language at the bottom of the menu. The game remembers it and opens the chronicle in that language. The logo keeps its proportions. Dirt roads turn muddy, puddles drain faster on paving and rain disturbs reflections."],
   109: ["Grass, marshes and reflections","Close-up grass detail follows the terrain type. Marsh edges blend gradually. Rivers and lakes have distinct waves, smoother shores and broader moonlight reflections. Lighting uses fewer samples at reduced automatic resolution."],
