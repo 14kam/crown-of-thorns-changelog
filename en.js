@@ -1,4 +1,5 @@
 window.notes.en={
+  114: ["Colours of Lombardy","Meadows are warmer, forests have cooler greens and marshes carry a hint of blue. Grass blades stand out more clearly up close. Ultra adds deeper daytime shadows, softer highlights and a subtle glow around bright reflections."],
   113: ["Milan at night, walls and benches","Weather affects moonlight. Fire casts a warm glow on characters and embers rise from hearths. In ULTRA, lamps reflect on wet paving. Improved wall, tower and bench collisions, sitting and standing up. Moved the market bench one tile. Shorter tree roots fade into the soil."],
   112: ["Morning mist and sunbeams","Mist thickens at dawn and drifts low over marshes until the wind disperses it. Zooming in reveals more ground detail. In ULTRA, sunlight filters through gaps in the canopy. Removed the duplicate fog layer and extended weather transitions."],
   111: ["Light and shadow","Shadows under boots follow each step. Terrain subtly tints characters and equipment. Shadows around foundations and plants are more natural. In ULTRA, weather affects shadow softness and adaptive quality reduces the sample count sooner under load."],
