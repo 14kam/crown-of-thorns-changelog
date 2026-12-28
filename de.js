@@ -1,4 +1,5 @@
 window.notes.de={
+  109: ["Gras, Sümpfe und Spiegelungen","Grasdetails beim Zoomen folgen dem Bodentyp. Sümpfe haben weichere Ränder. Flüsse und Seen zeigen unterschiedliche Wellen, sanftere Ufer und breitere Mondreflexe. Bei automatisch gesenkter Auflösung benötigt das Licht weniger Abtastungen."],
   108.1: ["Pflanzen und Holz in HD","Neue Grafiken für acht Baumvarianten und fünf Kräuter. Beim Heranzoomen erscheinen Grashalme und Holzmaserung. Die Bodentexturen nutzen je nach Gerät und Einstellungen 2K oder 4K."],
   108: ["Lebendige Wälder der Lombardei","Bäume variieren in Größe und Farbe. Böen bewegen Kronen und Schatten, die Stämme bleiben fest. Bäume werden vor dem Helden sanfter ausgeblendet. Am Boden wachsen Moose, Farne, Sträucher und Pilze zwischen Wurzeln, Laub und umgestürzten Stämmen."],
   107: ["Wiesen und Wegränder","Gras, Sand und Wege gehen weicher ineinander über. Kiesel, Blätter und Zweige bedecken den Boden. Gras wächst in Büscheln und gibt sanfter nach. Kräuter variieren in Größe und Neigung, wiegen sich im Wind und wirken im Baumschatten dunkler."],

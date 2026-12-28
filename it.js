@@ -1,4 +1,5 @@
 window.notes.it={
+  109: ["Erba, paludi e riflessi","Da vicino i dettagli dell’erba seguono il tipo di terreno. Le paludi hanno contorni più morbidi. Fiumi e laghi mostrano onde diverse, rive più graduali e un riflesso lunare più ampio. Quando la risoluzione scende automaticamente, il calcolo della luce è più leggero."],
   108.1: ["Vegetazione e legno in HD","Nuova grafica per otto varianti di alberi e cinque erbe. Lo zoom rivela fili d’erba e venature del legno. Le texture del terreno sono in 2K o 4K in base al dispositivo e alle impostazioni."],
   108: ["I boschi vivi della Lombardia","Gli alberi variano per dimensione e colore. Le raffiche muovono chiome e ombre mentre i tronchi restano fermi. Gli alberi sfumano più dolcemente davanti al protagonista. Tra le radici si trovano muschio, felci, arbusti, funghi, foglie secche e tronchi caduti."],
   107: ["Prati e sentieri","Erba, sabbia e sentieri si fondono più dolcemente. Sul terreno compaiono sassolini, foglie e rametti. L’erba cresce a ciuffi e si piega delicatamente. Le piante variano per dimensione e inclinazione, ondeggiano al vento e si scuriscono all’ombra degli alberi."],
