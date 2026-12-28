@@ -1,4 +1,5 @@
 window.notes.es={
+  121: ["Mercado junto al río","Se ha renovado el puesto de fruta de Milán y se han añadido dos puestos de verduras y cereales. Los toldos de lona ondean sobre cajas, cestas, sacos y barriles. Hay paja, hojas y tierra en los adoquines. Puedes seguir comprando a Matteo."],
   120: ["Las calles de Milán","Los adoquines tienen bordes irregulares y muestran huellas de ruedas de carro. La tierra se funde con la hierba en los márgenes. Entre las piedras crecen musgo y pequeñas matas de hierba. El juego reutiliza los parámetros de las gotas de lluvia."],
   119: ["Las fachadas de Milán","El desgaste del enlucido deja algunos ladrillos a la vista. La humedad en la base de los muros se acentúa tras la lluvia. Las vetas siguen la longitud de las vigas. Las ventanas tienen alféizares más profundos y contraventanas con herrajes abiertas en distintos ángulos."],
   118: ["Los tejados de Milán","Las tejas de barro tienen un perfil curvo y las pizarras se colocan en filas alternadas. La separación se adapta a la pendiente. Las cumbreras y limatesas llevan tejas de remate y los aleros muestran leves rastros de musgo y humedad."],

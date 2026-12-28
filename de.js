@@ -1,4 +1,5 @@
 window.notes.de={
+  121: ["Markt am Fluss","Der Obststand in Mailand wurde umgebaut. Zwei kleinere Stände zeigen Gemüse und Getreide. Über Holzkisten, Körben, Säcken und Fässern bewegen sich Stoffdächer im Wind. Stroh, Blätter und Erde liegen auf dem Pflaster. Einkaufen kannst du weiterhin bei Matteo."],
   120: ["Die Straßen Mailands","Pflastersteine haben unregelmäßige Kanten und Wagenräder hinterlassen Spuren im Straßenbelag. Am Wegesrand geht die Erde sanfter ins Gras über. In den Fugen wachsen Moos und Grasbüschel. Das Spiel verwendet berechnete Werte für Regentropfen erneut."],
   119: ["Mailands Fassaden","Unter verwittertem Putz kommen stellenweise Ziegel zum Vorschein. Nach Regen tritt die Feuchtigkeit am Sockel stärker hervor. Die Maserung folgt der Länge der Holzbalken. Die Fenster haben tiefere Simse und unterschiedlich weit geöffnete Läden mit Beschlägen."],
   118: ["Die Dächer Mailands","Tonziegel haben ein gewölbtes Profil, Schieferplatten liegen in versetzten Reihen. Die Abstände richten sich nach der Dachneigung. Firstziegel bedecken Firste und Grate. An den Traufen zeigen sich Spuren von Moos und Feuchtigkeit."],

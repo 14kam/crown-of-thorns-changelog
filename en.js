@@ -1,4 +1,5 @@
 window.notes.en={
+  121: ["Riverside market","Milan’s fruit stall has been rebuilt and two smaller stands now display vegetables and grain. Canvas awnings ripple in the wind above wooden crates, baskets, sacks and barrels. Straw, leaves and dirt dot the cobbles. Matteo still handles trade."],
   120: ["The streets of Milan","Cobbles have irregular edges and cart wheels have worn tracks into the streets. Dirt blends into grass along the verges, with moss and tufts of grass between stones. The game now reuses raindrop parameters."],
   119: ["The façades of Milan","Worn plaster reveals patches of brickwork. Damp at the base of buildings deepens after rain. Grain follows the length of timber beams. Windows have deeper sills and shutters with fittings, set at different angles."],
   118: ["The rooftops of Milan","Clay tiles have a curved profile and slate tiles form staggered rows. The spacing follows the slope of each roof. Ridge caps cover the peaks and hips, with traces of moss and damp along the eaves."],
