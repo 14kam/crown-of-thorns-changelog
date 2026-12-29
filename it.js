@@ -1,4 +1,6 @@
 window.notes.it={
+  135: ["Luce nei prati e ombre dei piedi","La luce illumina le punte dell’erba e la base resta in ombra. Le ombre degli stivali ruotano con i piedi. In ULTRA quelle degli abitanti appaiono gradualmente avvicinando la visuale."],
+  134.9: ["Erba che reagisce ai personaggi","In ULTRA si vedono più ciuffi d’erba avvicinando la visuale. I fili si piegano e si aprono attorno all’eroe, agli abitanti e ai mostri."],
   134.8: ["Illuminazione calcolata sulla GPU","WebGPU ULTRA calcola ombre di contatto, bagliori e raggi di luce in gruppi di 8 × 8 a metà larghezza e altezza. I rapporti distinguono WebGPU LOW e ULTRA."],
   134.7: ["ULTRA su WebGPU","WebGPU ora supporta ULTRA con illuminazione, correzione del colore, meteo e nebbia di guerra. Puoi passare da LOW a ULTRA senza cambiare motore. WebGL 2 resta la scelta predefinita."],
   134.6: ["WebGPU sperimentale","Scegli WebGL 2, WebGPU o Automatico nelle opzioni grafiche. Salva e ricarica la pagina.","WebGL 2 resta predefinito. WebGPU usa LOW. ULTRA e il ripristino dopo un errore WebGPU usano WebGL 2.","Le opzioni e i rapporti sulle prestazioni mostrano il motore di rendering attivo nel mondo di gioco."],

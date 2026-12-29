@@ -1,4 +1,6 @@
 window.notes.en={
+  135: ["Meadow lighting and foot shadows","Light catches the tips of grass while the roots stay darker. Shadows under boots turn with the feet. In ULTRA, residents’ foot shadows fade in as you zoom in."],
+  134.9: ["Grass reacts to characters","ULTRA adds extra clumps of grass as you zoom in. Blades bend and part around the hero, townspeople and monsters."],
   134.8: ["GPU lighting calculations","WebGPU ULTRA computes contact shadows, bloom and light shafts in 8 × 8 groups at half width and height. Performance reports distinguish WebGPU LOW and ULTRA."],
   134.7: ["ULTRA on WebGPU","WebGPU now supports ULTRA lighting, colour grading, weather and fog of war. Switch between LOW and ULTRA without changing engines. WebGL 2 remains the default."],
   134.6: ["Experimental WebGPU","Select WebGL 2, WebGPU or Automatic in graphics options. Save and reload after changing the setting.","WebGL 2 remains the default. WebGPU uses LOW. ULTRA and recovery after a WebGPU error use WebGL 2.","Options and performance reports show the active world renderer."],

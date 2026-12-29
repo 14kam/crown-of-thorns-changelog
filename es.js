@@ -1,4 +1,6 @@
 window.notes.es={
+  135: ["Luz en los prados y sombras de los pies","La luz resalta las puntas de la hierba y la base queda en sombra. Las sombras de las botas giran con los pies. En ULTRA, las de los habitantes aparecen gradualmente al acercar la cámara."],
+  134.9: ["Hierba que reacciona a los personajes","En ULTRA aparecen más matas al acercar la cámara. La hierba se dobla y se abre alrededor del héroe, los habitantes y los monstruos."],
   134.8: ["Iluminación calculada en la GPU","WebGPU ULTRA calcula sombras de contacto, resplandor y rayos de luz en grupos de 8 × 8 a la mitad del ancho y del alto. Los informes distinguen WebGPU LOW y ULTRA."],
   134.7: ["ULTRA en WebGPU","WebGPU ahora admite ULTRA con iluminación, ajuste de color, clima y niebla de guerra. Puedes alternar entre LOW y ULTRA sin cambiar de motor. WebGL 2 sigue siendo la opción predeterminada."],
   134.6: ["WebGPU experimental","Selecciona WebGL 2, WebGPU o Automático en las opciones gráficas. Guarda la partida y recarga la página.","WebGL 2 sigue siendo la opción predeterminada. WebGPU usa LOW. ULTRA y la recuperación tras un fallo de WebGPU usan WebGL 2.","Las opciones y los informes de rendimiento muestran el motor de renderizado activo del mundo."],

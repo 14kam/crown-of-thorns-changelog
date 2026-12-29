@@ -1,5 +1,7 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[135,"2026-12-29","Światło na łąkach i cienie stóp",["Grafika"],["Światło podkreśla końcówki traw, a u nasady kęp jest ciemniej. Cienie pod butami obracają się razem ze stopami. W ULTRA cienie stóp mieszkańców pojawiają się płynnie przy zbliżeniu."]],
+[134.9,"2026-12-29","Trawa reaguje na postacie",["Grafika"],["W ULTRA przy zbliżeniu widać dodatkowe kępy trawy. Źdźbła uginają się i rozchylają przy bohaterze, mieszkańcach i potworach."]],
 [134.8,"2026-12-29","Obliczenia oświetlenia na GPU",["Grafika"],["WebGPU ULTRA oblicza cienie kontaktowe, poświatę i promienie światła w grupach 8 × 8 przy połowie szerokości i wysokości obrazu. Raporty wydajności rozróżniają WebGPU LOW i ULTRA."]],
 [134.7,"2026-12-29","ULTRA w WebGPU",["Grafika"],["WebGPU obsługuje teraz także profil ULTRA z oświetleniem, korekcją barw, efektami pogody i mgłą wojny. Możesz przełączać LOW i ULTRA bez zmiany silnika. WebGL 2 pozostaje trybem domyślnym."]],
 [134.6,"2026-12-29","WebGPU w trybie eksperymentalnym",["Grafika","Wydajność"],["W opcjach grafiki możesz wybrać WebGL 2, WebGPU lub tryb automatyczny. Po zmianie zapisz grę i odśwież stronę.","WebGL 2 pozostaje domyślny. WebGPU korzysta z LOW. ULTRA oraz powrót po błędzie WebGPU korzystają z WebGL 2.","Opcje i raporty wydajności pokazują aktywny silnik świata."]],

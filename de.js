@@ -1,4 +1,6 @@
 window.notes.de={
+  135: ["Licht auf Wiesen und Fußschatten","Licht hebt die Grashalmspitzen hervor, während der Ansatz dunkler bleibt. Schatten unter Stiefeln drehen sich mit den Füßen. In ULTRA werden die Fußschatten der Bewohner beim Heranzoomen sanft eingeblendet."],
+  134.9: ["Gras reagiert auf Figuren","In ULTRA erscheinen beim Heranzoomen zusätzliche Grasbüschel. Die Halme biegen sich um den Helden, Bewohner und Monster."],
   134.8: ["Lichtberechnung auf der GPU","WebGPU ULTRA berechnet Kontaktschatten, Leuchten und Lichtstrahlen in 8 × 8 Gruppen bei halber Bildbreite und -höhe. Leistungsberichte unterscheiden WebGPU LOW und ULTRA."],
   134.7: ["ULTRA mit WebGPU","WebGPU unterstützt jetzt ULTRA mit Beleuchtung, Farbkorrektur, Wetter und Kriegsnebel. LOW und ULTRA lassen sich ohne Engine-Wechsel umschalten. WebGL 2 bleibt der Standard."],
   134.6: ["Experimentelles WebGPU","Wähle WebGL 2, WebGPU oder Automatisch in den Grafikoptionen. Speichere und lade die Seite neu.","WebGL 2 bleibt Standard. WebGPU nutzt LOW. ULTRA und die Wiederherstellung nach WebGPU-Fehlern nutzen WebGL 2.","Optionen und Leistungsberichte zeigen die aktive Grafik-Engine der Spielwelt."],

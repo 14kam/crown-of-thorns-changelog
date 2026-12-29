@@ -1,4 +1,6 @@
 window.notes.fr={
+  135: ["Lumière des prés et ombres des pieds","La lumière effleure les pointes de l’herbe et la base reste sombre. Les ombres pivotent avec les pieds. En ULTRA, celles des habitants apparaissent progressivement en zoomant."],
+  134.9: ["Herbe réactive","En ULTRA, des touffes supplémentaires apparaissent en zoomant. Les brins se courbent et s’écartent autour du héros, des habitants et des monstres."],
   134.8: ["Éclairage calculé sur le GPU","WebGPU ULTRA calcule les ombres de contact, les halos et les rayons lumineux par groupes de 8 × 8 à mi-largeur et mi-hauteur. Les rapports distinguent WebGPU LOW et ULTRA."],
   134.7: ["ULTRA avec WebGPU","WebGPU propose désormais le profil ULTRA avec éclairage, étalonnage des couleurs, météo et brouillard de guerre. Passez de LOW à ULTRA sans changer de moteur. WebGL 2 reste le choix par défaut."],
   134.6: ["WebGPU expérimental","Choisissez WebGL 2, WebGPU ou Automatique dans les options graphiques. Sauvegardez et rechargez la page.","WebGL 2 reste le choix par défaut. WebGPU utilise LOW. ULTRA et la reprise après une erreur WebGPU utilisent WebGL 2.","Les options et les rapports de performances indiquent le moteur de rendu du monde actif."],
