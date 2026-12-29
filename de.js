@@ -1,4 +1,7 @@
 window.notes.de={
+  138: ["Wasser und Spiegelungen","In ULTRA spiegeln sich Figuren im Wasser. Kiesel im seichten Wasser, Schaum an Felsen und Brücken und Abendlicht beleben die Ufer."],
+  137: ["Indirektes Licht","Mauern werfen warmes Licht auf Figuren. Tiefere Schatten betonen Fundamente und Lichtstrahlen streuen im Nebel."],
+  136: ["3D-Gras","In ULTRA wiegen sich Grashalme im Wind und richten sich nach dem Vorbeigehen wieder auf. Kies säumt Wege und Moos wächst unter Bäumen."],
   135: ["Licht auf Wiesen und Fußschatten","Licht hebt die Grashalmspitzen hervor, während der Ansatz dunkler bleibt. Schatten unter Stiefeln drehen sich mit den Füßen. In ULTRA werden die Fußschatten der Bewohner beim Heranzoomen sanft eingeblendet."],
   134.9: ["Gras reagiert auf Figuren","In ULTRA erscheinen beim Heranzoomen zusätzliche Grasbüschel. Die Halme biegen sich um den Helden, Bewohner und Monster."],
   134.8: ["Lichtberechnung auf der GPU","WebGPU ULTRA berechnet Kontaktschatten, Leuchten und Lichtstrahlen in 8 × 8 Gruppen bei halber Bildbreite und -höhe. Leistungsberichte unterscheiden WebGPU LOW und ULTRA."],

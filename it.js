@@ -1,4 +1,7 @@
 window.notes.it={
+  138: ["Acqua e riflessi","In ULTRA i personaggi si riflettono nell’acqua. Si vedono ciottoli nei bassi fondali, schiuma vicino a rocce e ponti e riflessi al tramonto."],
+  137: ["Luce riflessa","I muri riflettono luce calda sui personaggi. Le ombre alla base degli edifici sono più profonde e i raggi si diffondono nella foschia."],
+  136: ["Erba 3D","In ULTRA i fili d’erba ondeggiano al vento e si rialzano dopo il passaggio dei personaggi. Ghiaia lungo i sentieri e muschio sotto gli alberi."],
   135: ["Luce nei prati e ombre dei piedi","La luce illumina le punte dell’erba e la base resta in ombra. Le ombre degli stivali ruotano con i piedi. In ULTRA quelle degli abitanti appaiono gradualmente avvicinando la visuale."],
   134.9: ["Erba che reagisce ai personaggi","In ULTRA si vedono più ciuffi d’erba avvicinando la visuale. I fili si piegano e si aprono attorno all’eroe, agli abitanti e ai mostri."],
   134.8: ["Illuminazione calcolata sulla GPU","WebGPU ULTRA calcola ombre di contatto, bagliori e raggi di luce in gruppi di 8 × 8 a metà larghezza e altezza. I rapporti distinguono WebGPU LOW e ULTRA."],

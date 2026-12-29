@@ -1,4 +1,7 @@
 window.notes.es={
+  138: ["Agua y reflejos","En ULTRA los personajes se reflejan en el agua. Hay piedras en los bajíos, espuma junto a rocas y puentes y reflejos al atardecer."],
+  137: ["Luz reflejada","Los muros reflejan luz cálida sobre los personajes. Las sombras se acentúan en los cimientos y los rayos se difunden en la niebla."],
+  136: ["Hierba 3D","En ULTRA las briznas se mecen y se enderezan al pasar los personajes. Hay grava junto a los caminos y musgo bajo los árboles."],
   135: ["Luz en los prados y sombras de los pies","La luz resalta las puntas de la hierba y la base queda en sombra. Las sombras de las botas giran con los pies. En ULTRA, las de los habitantes aparecen gradualmente al acercar la cámara."],
   134.9: ["Hierba que reacciona a los personajes","En ULTRA aparecen más matas al acercar la cámara. La hierba se dobla y se abre alrededor del héroe, los habitantes y los monstruos."],
   134.8: ["Iluminación calculada en la GPU","WebGPU ULTRA calcula sombras de contacto, resplandor y rayos de luz en grupos de 8 × 8 a la mitad del ancho y del alto. Los informes distinguen WebGPU LOW y ULTRA."],

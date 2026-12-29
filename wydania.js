@@ -1,5 +1,8 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[138,"2026-12-29","Woda i odbicia",["Grafika"],["W ULTRA woda odbija poruszające się postacie. Widać kamyki na płyciznach, pianę przy skałach i mostach oraz blask zachodu słońca."]],
+[137,"2026-12-29","Światło odbite",["Grafika"],["Mury rzucają ciepły odblask na postacie. Pogłębiliśmy cienie u podstawy budynków i poprawiliśmy rozpraszanie światła we mgle."]],
+[136,"2026-12-29","Trawa 3D",["Grafika"],["W ULTRA źdźbła trawy falują na wietrze i podnoszą się po przejściu postaci. Przy drogach pojawił się żwir, a pod drzewami mech."]],
 [135,"2026-12-29","Światło na łąkach i cienie stóp",["Grafika"],["Światło podkreśla końcówki traw, a u nasady kęp jest ciemniej. Cienie pod butami obracają się razem ze stopami. W ULTRA cienie stóp mieszkańców pojawiają się płynnie przy zbliżeniu."]],
 [134.9,"2026-12-29","Trawa reaguje na postacie",["Grafika"],["W ULTRA przy zbliżeniu widać dodatkowe kępy trawy. Źdźbła uginają się i rozchylają przy bohaterze, mieszkańcach i potworach."]],
 [134.8,"2026-12-29","Obliczenia oświetlenia na GPU",["Grafika"],["WebGPU ULTRA oblicza cienie kontaktowe, poświatę i promienie światła w grupach 8 × 8 przy połowie szerokości i wysokości obrazu. Raporty wydajności rozróżniają WebGPU LOW i ULTRA."]],

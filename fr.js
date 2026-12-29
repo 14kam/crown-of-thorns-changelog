@@ -1,4 +1,7 @@
 window.notes.fr={
+  138: ["Eau et reflets","En ULTRA, les personnages se reflètent dans l’eau. Galets, écume près des rochers et des ponts et reflets du couchant animent les rives."],
+  137: ["Lumière réfléchie","Les murs renvoient une lumière chaude sur les personnages. Les ombres au pied des murs sont plus profondes et les rayons se diffusent dans la brume."],
+  136: ["Herbe en 3D","En ULTRA, les brins ondulent au vent et se redressent après le passage des personnages. Du gravier borde les chemins et de la mousse pousse sous les arbres."],
   135: ["Lumière des prés et ombres des pieds","La lumière effleure les pointes de l’herbe et la base reste sombre. Les ombres pivotent avec les pieds. En ULTRA, celles des habitants apparaissent progressivement en zoomant."],
   134.9: ["Herbe réactive","En ULTRA, des touffes supplémentaires apparaissent en zoomant. Les brins se courbent et s’écartent autour du héros, des habitants et des monstres."],
   134.8: ["Éclairage calculé sur le GPU","WebGPU ULTRA calcule les ombres de contact, les halos et les rayons lumineux par groupes de 8 × 8 à mi-largeur et mi-hauteur. Les rapports distinguent WebGPU LOW et ULTRA."],

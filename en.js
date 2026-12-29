@@ -1,4 +1,7 @@
 window.notes.en={
+  138: ["Water and reflections","ULTRA reflects moving characters on water. Look for pebbles in the shallows, foam by rocks and bridges, and the glow of sunset."],
+  137: ["Reflected light","Walls cast a warm tint on characters. Deeper shadows ground buildings and light scatters through mist."],
+  136: ["3D grass","In ULTRA, grass blades sway in the wind and spring back after characters pass. Gravel borders paths and moss grows under trees."],
   135: ["Meadow lighting and foot shadows","Light catches the tips of grass while the roots stay darker. Shadows under boots turn with the feet. In ULTRA, residents’ foot shadows fade in as you zoom in."],
   134.9: ["Grass reacts to characters","ULTRA adds extra clumps of grass as you zoom in. Blades bend and part around the hero, townspeople and monsters."],
   134.8: ["GPU lighting calculations","WebGPU ULTRA computes contact shadows, bloom and light shafts in 8 × 8 groups at half width and height. Performance reports distinguish WebGPU LOW and ULTRA."],
