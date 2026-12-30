@@ -1,4 +1,5 @@
 window.notes.it={
+  139: ["Sotto le chiome degli alberi","Quando le chiome degli alberi nascondono il personaggio, le foglie intorno alla sua sagoma diventano semitrasparenti. La base dei tronchi resta visibile.","Gli alberi hanno altezze più varie e le ombre soffuse fanno sì che le radici si fondano con il terreno del bosco."],
   138: ["Acqua e riflessi","In ULTRA i personaggi si riflettono nell’acqua. Si vedono ciottoli nei bassi fondali, schiuma vicino a rocce e ponti e riflessi al tramonto."],
   137: ["Luce riflessa","I muri riflettono luce calda sui personaggi. Le ombre alla base degli edifici sono più profonde e i raggi si diffondono nella foschia."],
   136: ["Erba 3D","In ULTRA i fili d’erba ondeggiano al vento e si rialzano dopo il passaggio dei personaggi. Ghiaia lungo i sentieri e muschio sotto gli alberi."],

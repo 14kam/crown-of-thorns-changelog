@@ -1,4 +1,5 @@
 window.notes.en={
+  139: ["Beneath the canopy","When trees block your view of the hero, the leaves around the hero’s silhouette turn translucent. The bases of the trunks stay visible.","Trees vary more in height, and soft shadows help the roots blend into the forest floor."],
   138: ["Water and reflections","ULTRA reflects moving characters on water. Look for pebbles in the shallows, foam by rocks and bridges, and the glow of sunset."],
   137: ["Reflected light","Walls cast a warm tint on characters. Deeper shadows ground buildings and light scatters through mist."],
   136: ["3D grass","In ULTRA, grass blades sway in the wind and spring back after characters pass. Gravel borders paths and moss grows under trees."],

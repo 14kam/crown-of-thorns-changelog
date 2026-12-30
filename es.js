@@ -1,4 +1,5 @@
 window.notes.es={
+  139: ["Bajo las copas de los árboles","Cuando las copas de los árboles ocultan a tu personaje, las hojas que rodean su silueta se vuelven translúcidas. La base de los troncos sigue visible.","La altura de los árboles es más variada y las sombras suaves integran las raíces en el suelo del bosque."],
   138: ["Agua y reflejos","En ULTRA los personajes se reflejan en el agua. Hay piedras en los bajíos, espuma junto a rocas y puentes y reflejos al atardecer."],
   137: ["Luz reflejada","Los muros reflejan luz cálida sobre los personajes. Las sombras se acentúan en los cimientos y los rayos se difunden en la niebla."],
   136: ["Hierba 3D","En ULTRA las briznas se mecen y se enderezan al pasar los personajes. Hay grava junto a los caminos y musgo bajo los árboles."],

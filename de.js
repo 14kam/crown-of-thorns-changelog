@@ -1,4 +1,5 @@
 window.notes.de={
+  139: ["Unter dem Blätterdach","Wenn Baumkronen die Sicht auf deine Figur verdecken, werden die Blätter um ihre Silhouette herum durchscheinend. Der untere Teil der Stämme bleibt sichtbar.","Die Bäume unterscheiden sich stärker in der Höhe. Weiche Schatten lassen die Wurzeln natürlicher in den Waldboden übergehen."],
   138: ["Wasser und Spiegelungen","In ULTRA spiegeln sich Figuren im Wasser. Kiesel im seichten Wasser, Schaum an Felsen und Brücken und Abendlicht beleben die Ufer."],
   137: ["Indirektes Licht","Mauern werfen warmes Licht auf Figuren. Tiefere Schatten betonen Fundamente und Lichtstrahlen streuen im Nebel."],
   136: ["3D-Gras","In ULTRA wiegen sich Grashalme im Wind und richten sich nach dem Vorbeigehen wieder auf. Kies säumt Wege und Moos wächst unter Bäumen."],

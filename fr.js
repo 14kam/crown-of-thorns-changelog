@@ -1,4 +1,5 @@
 window.notes.fr={
+  139: ["Sous la canopée","Quand les arbres masquent votre personnage, le feuillage autour de sa silhouette devient translucide. La base des troncs reste visible.","La hauteur des arbres varie davantage et des ombres douces fondent les racines dans le sol de la forêt."],
   138: ["Eau et reflets","En ULTRA, les personnages se reflètent dans l’eau. Galets, écume près des rochers et des ponts et reflets du couchant animent les rives."],
   137: ["Lumière réfléchie","Les murs renvoient une lumière chaude sur les personnages. Les ombres au pied des murs sont plus profondes et les rayons se diffusent dans la brume."],
   136: ["Herbe en 3D","En ULTRA, les brins ondulent au vent et se redressent après le passage des personnages. Du gravier borde les chemins et de la mousse pousse sous les arbres."],

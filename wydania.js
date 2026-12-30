@@ -1,5 +1,6 @@
 // Numer, data, tytuł, kategorie, lista zmian. Najnowsze wydanie na początku.
 window.worldforgeReleases = [
+[139,"2026-12-30","Bohater w cieniu drzew",["Grafika"],["Gdy korony drzew zasłaniają bohatera, liście wokół jego sylwetki stają się półprzezroczyste. Podstawy pni pozostają widoczne.","Drzewa bardziej różnią się wysokością, a delikatne cienie przy korzeniach łączą je z leśnym podłożem."]],
 [138,"2026-12-29","Woda i odbicia",["Grafika"],["W ULTRA woda odbija poruszające się postacie. Widać kamyki na płyciznach, pianę przy skałach i mostach oraz blask zachodu słońca."]],
 [137,"2026-12-29","Światło odbite",["Grafika"],["Mury rzucają ciepły odblask na postacie. Pogłębiliśmy cienie u podstawy budynków i poprawiliśmy rozpraszanie światła we mgle."]],
 [136,"2026-12-29","Trawa 3D",["Grafika"],["W ULTRA źdźbła trawy falują na wietrze i podnoszą się po przejściu postaci. Przy drogach pojawił się żwir, a pod drzewami mech."]],
