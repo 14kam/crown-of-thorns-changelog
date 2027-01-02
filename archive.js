@@ -1,4 +1,6 @@
 const labels={
+ ru:"История обновлений|Хроника игры|Играть|Все|Мир|Бой|Графика|Интерфейс|Производительность|Поиск обновлений…|Версии|Развернуть все|Свернуть все|Последняя|Версии не найдены|Сбросить фильтры|Наверх",
+ zh:"更新日志|游戏更新历史|开始游戏|全部|世界|战斗|画面|界面|性能|搜索更新…|版本|全部展开|全部收起|最新|没有匹配的版本|清除筛选|返回顶部",
  pl:"Kronika zmian|Historia aktualizacji gry|Graj|Wszystkie|Świat|Walka|Grafika|Interfejs|Wydajność|Szukaj w zmianach…|Wersje|Rozwiń wszystko|Zwiń wszystko|Najnowsza|Brak pasujących wersji|Wyczyść filtry|Na górę",
  en:"Patch notes|Game update history|Play|All|World|Combat|Graphics|Interface|Performance|Search updates…|Versions|Expand all|Collapse all|Latest|No matching versions|Clear filters|Back to top",
  de:"Patchnotes|Alle Spielupdates im Überblick|Spielen|Alle|Welt|Kampf|Grafik|Menüs|Leistung|Updates durchsuchen…|Versionen|Alle öffnen|Alle schließen|Aktuell|Keine passenden Versionen|Filter löschen|Nach oben",
@@ -43,6 +45,11 @@ function render(){
  $('empty').hidden=!!list.children.length;toggleLabel()
 }
 function language(l){
+ const gameUrl=new URL($('play').href,location.href)
+ gameUrl.searchParams.set('lang',l)
+ $('play').href=gameUrl.href
+ document.querySelector('a.brand').href=gameUrl.href
+ $('lang').setAttribute('aria-label',({pl:'Język',en:'Language',fr:'Langue',de:'Sprache',es:'Idioma',it:'Lingua',ru:'Язык',zh:'语言'})[l])
  locale=l;strings=labels[l].split('|');document.documentElement.lang=l;$('lang').value=l
  document.title='Crown of Thorns: The Last Confession · '+strings[0]
  for(const [id,i] of Object.entries({title:0,sub:1,play:2,none:14,clear:15,up:16}))$(id).textContent=strings[i]

@@ -1,5 +1,7 @@
 (()=>{
  const copy={
+ ru:'Снимки игры|Добавить через GitHub ↗|Выберите файлы PNG, JPG или WebP и подтвердите изменения. Публиковать могут только редакторы.|Снимков пока нет.|Загрузка…|Не удалось загрузить галерею.|Обновить|Закрыть|Назад|Далее',
+ zh:'游戏截图|通过GitHub添加截图 ↗|选择PNG、JPG或WebP文件并提交更改。仅编辑者可发布。|暂无截图。|正在加载…|无法加载图库。|刷新|关闭|上一张|下一张',
  pl:'Galeria z gry|Dodaj zrzuty przez GitHub ↗|Wybierz pliki PNG, JPG lub WebP i zatwierdź zmiany w repozytorium. Publikować mogą tylko redaktorzy.|Brak opublikowanych zrzutów.|Wczytywanie…|Nie udało się wczytać galerii.|Odśwież|Zamknij|Poprzedni|Następny',
  en:'Game screenshots|Add screenshots via GitHub ↗|Select PNG, JPG or WebP files and commit the changes. Only editors can publish.|No screenshots published yet.|Loading…|Could not load the gallery.|Refresh|Close|Previous|Next',
  de:'Spielgalerie|Bilder über GitHub hinzufügen ↗|PNG-, JPG- oder WebP-Dateien wählen und Änderungen bestätigen. Nur Redakteure können veröffentlichen.|Noch keine Bilder veröffentlicht.|Lädt…|Galerie konnte nicht geladen werden.|Aktualisieren|Schließen|Zurück|Weiter',
